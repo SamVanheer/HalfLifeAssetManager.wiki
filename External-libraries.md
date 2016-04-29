@@ -1,5 +1,3 @@
-## External libraries
-
 There are several external libraries used by the Tools codebase:
 
 * GLEW: The OpenGL Extension Wrangler library: Version 1.13.0
