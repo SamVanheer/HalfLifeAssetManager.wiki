@@ -2,3 +2,4 @@
 * [[External Libraries|External-libraries]]
 * [[Libraries|Libraries]]
 * [[Tools|Tools]]
+* [[C++ Documentation|https://samvanheer.github.io/HL_Tools/docs/html]]
