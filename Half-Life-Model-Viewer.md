@@ -39,6 +39,8 @@ Changes compared to Jed's Model Viewer and HLMV 1.25:
     * Cull backfaces
     * Adjust First and Third person Field Of View
     * Display surface normals
+    * Show world axes, just like Hammer does
+    * Multiply pitch with framerate to simulate pitch changes
 * Text boxes that represent numbers use widgets that restrict input to numeric characters
 * The texture in the Textures panel can be dragged around
 * Maximum zoom level in the Textures panel is now x 10
