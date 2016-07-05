@@ -54,31 +54,41 @@ Changes compared to Jed's Model Viewer and HLMV 1.25:
 
 ### Modern UI
 
+<a href="http://i.imgur.com/DSCiKfz.png">
 <img src="http://i.imgur.com/DSCiKfz.png" width="1000">
+</a>
 
 Half-Life Model Viewer uses wxWidgets, which provides it with a modern, cross-platform UI.
 
 ### Bone information
 
+<a href="http://i.imgur.com/3PkxvTi.png">
 <img src="http://i.imgur.com/3PkxvTi.png" width="1000">
+</a>
 
 The new Bones control panel displays information about each bone and highlights the currently selected bone.
 
 ### Attachment information
 
+<a href="http://i.imgur.com/7EGhUrV.png">
 <img src="http://i.imgur.com/7EGhUrV.png" width="1000">
+</a>
 
 The new Attachments control panel displays information about each attachment and highlights the currently selected attachment.
 
 ### Updated Weapon Origin view
 
+<a href="http://i.imgur.com/CDC4bHA.png">
 <img src="http://i.imgur.com/CDC4bHA.png" width="1000">
+</a>
 
 The Weapon Origin view has been updated. It can now be used at any time, rather than when using a specific control panel. The Field Of View for both Free view and Weapon Origin view can be adjusted separately.
 
 ### Mirroring
 
+<a href="http://i.imgur.com/atLiTs6.png">
 <img src="http://i.imgur.com/atLiTs6.png" width="1000">
+</a>
 
 Several improvements have been made to the mirroring of models. The Mirror On Ground option now restricts itself to the ground, rather than being rendered underneath regardless of whether it's visibly inside the ground area.
 
