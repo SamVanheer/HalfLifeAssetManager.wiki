@@ -49,3 +49,37 @@ Changes compared to Jed's Model Viewer and HLMV 1.25:
 * Added front-end for StudioMdl and MdlDec command line tools; this uses a generalized template approach for command line configurations to allow you to easily run the tools with slight differences in input
 * The editor for QC files is now the system default for the file type
 * Added option to edit sequence events
+
+## Screenshots
+
+### Modern UI
+
+<img src="http://i.imgur.com/DSCiKfz.png" width="1000">
+
+Half-Life Model Viewer uses wxWidgets, which provides it with a modern, cross-platform UI.
+
+### Bone information
+
+<img src="http://i.imgur.com/3PkxvTi.png" width="1000">
+
+The new Bones control panel displays information about each bone and highlights the currently selected bone.
+
+### Attachment information
+
+<img src="http://i.imgur.com/7EGhUrV.png" width="1000">
+
+The new Attachments control panel displays information about each attachment and highlights the currently selected attachment.
+
+### Updated Weapon Origin view
+
+<img src="http://i.imgur.com/CDC4bHA.png" width="1000">
+
+The Weapon Origin view has been updated. It can now be used at any time, rather than when using a specific control panel. The Field Of View for both Free view and Weapon Origin view can be adjusted separately.
+
+### Mirroring
+
+<img src="http://i.imgur.com/atLiTs6.png" width="1000">
+
+Several improvements have been made to the mirroring of models. The Mirror On Ground option now restricts itself to the ground, rather than being rendered underneath regardless of whether it's visibly inside the ground area.
+
+It is now possible to mirror the model itself on all 3 axes. This allows you to view Counter-Strike weapon models as they appear in-game by mirroring them on the Y axis.
