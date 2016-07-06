@@ -1,5 +1,9 @@
 Half-Life Model Viewer is a brand new tool based on HLMV 1.25 and Jed's Model Viewer 1.36 that provides an entirely rebuilt model viewer. Unlike previous model viewers, this tool uses a cross-platform GUI library, minimizes direct use of platform specific code, and is designed to allow for maximum code reuse.
 
+## Download
+
+Half-Life Model Viewer can be downloaded here: https://dl.dropboxusercontent.com/u/46048979/HLMV_standalone.rar
+
 ## Options
 
 Model viewer provides a number of options that allow for customization and enables it to provide a more complete representation of the models it has.
