@@ -16,5 +16,6 @@ Paths:
 * GLM: external/GLM
 * FMOD: external/FMOD
 * Angelscript: external/Angelscript
+* wxWidgets: external/wxWidgets
 
-wxWidgets is currently hardcoded to C:\wxWidgets-3.1.0. This will be changed to also use the external directory. You may use symlinks here if your operating system and the compiler supports it.
+You may use symlinks here if your operating system and the compiler supports it.
