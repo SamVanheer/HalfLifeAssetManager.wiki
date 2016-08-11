@@ -53,6 +53,7 @@ Changes compared to Jed's Model Viewer and HLMV 1.25:
 * Added front-end for StudioMdl and MdlDec command line tools; this uses a generalized template approach for command line configurations to allow you to easily run the tools with slight differences in input
 * The editor for QC files is now the system default for the file type
 * Added option to edit sequence events
+* Implemented high FPS render loop with frame limiter to prevent stuttering.
 
 ## Screenshots
 
