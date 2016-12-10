@@ -54,6 +54,7 @@ Changes compared to Jed's Model Viewer and HLMV 1.25:
 * The editor for QC files is now the system default for the file type
 * Added option to edit sequence events
 * Implemented high FPS render loop with frame limiter to prevent stuttering.
+* Added fullbright rendering support (Svengine specific).
 
 ## Screenshots
 
