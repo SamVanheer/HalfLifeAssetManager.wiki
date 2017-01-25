@@ -14,3 +14,5 @@ The HTML that is generated references doc.css. For a sample CSS file, see `sampl
 ## Download
 
 The latest version, including SC 5.10 documentation source and a batch file to generate it can be downloaded here: https://dl.dropboxusercontent.com/u/46048979/ASDocGenerator.rar
+
+You will also need the VS2015 redistributable: https://www.microsoft.com/en-us/download/details.aspx?id=48145
