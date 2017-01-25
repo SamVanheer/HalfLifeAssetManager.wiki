@@ -10,3 +10,7 @@ To use the generator, launch it with the following arguments:
 `<outputDirectory>` is the  (relative or absolute) directory to output documentation to.
 
 The HTML that is generated references doc.css. For a sample CSS file, see `samples/asdocgenerator/doc.css`.
+
+## Download
+
+The latest version, including SC 5.10 documentation source and a batch file to generate it can be downloaded here: https://dl.dropboxusercontent.com/u/46048979/ASDocGenerator.rar
