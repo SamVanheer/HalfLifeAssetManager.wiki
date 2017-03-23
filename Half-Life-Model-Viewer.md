@@ -2,7 +2,7 @@ Half-Life Model Viewer is a brand new tool based on HLMV 1.25 and Jed's Model Vi
 
 ## Download
 
-Half-Life Model Viewer can be downloaded here: https://dl.dropboxusercontent.com/u/46048979/HLMV_standalone.rar
+Half-Life Model Viewer can be downloaded here: https://www.dropbox.com/s/3j1r5sebsrbhzhq/HLMV_standalone.rar?dl=0
 
 ## Options
 
