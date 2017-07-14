@@ -14,6 +14,13 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.1 Beta
+
+* Upgraded FMod sound system from FMod Ex to FMod Studio (Thanks Joël Troch)
+* Fixed program icon not being used
+* Activate Windows XP support to prevent compatibility issues
+* Added global model flags control panel
+
 ### V2.0 Beta
 
 Changes compared to Jed's Model Viewer and HLMV 1.25:
