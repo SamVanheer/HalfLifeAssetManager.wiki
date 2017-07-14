@@ -2,7 +2,7 @@ Half-Life Model Viewer is a brand new tool based on HLMV 1.25 and Jed's Model Vi
 
 ## Download
 
-Half-Life Model Viewer can be downloaded here: https://www.dropbox.com/s/3j1r5sebsrbhzhq/HLMV_standalone.rar?dl=0
+See the releases for a download link: https://github.com/SamVanheer/HL_Tools/releases
 
 ## Options
 
@@ -18,7 +18,7 @@ Game configurations allow model viewer to access game content located in both th
 
 * Upgraded FMod sound system from FMod Ex to FMod Studio (Thanks Joël Troch)
 * Fixed program icon not being used
-* Activate Windows XP support to prevent compatibility issues
+* Activated Windows XP support to prevent compatibility issues
 * Added global model flags control panel
 
 ### V2.0 Beta
