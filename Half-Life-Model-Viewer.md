@@ -14,6 +14,10 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.3 Beta
+
+* Increased maximum texture dimensions to 4096
+
 ### V2.2 Beta
 
 * Upgraded wxWidgets to 3.1.2
