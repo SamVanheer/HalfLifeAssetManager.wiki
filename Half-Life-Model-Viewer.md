@@ -14,6 +14,12 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.2 Beta
+
+* Upgraded wxWidgets to 3.1.2
+* (For developers only) Reworked wxWidgets library dependency lookup to find the installation automatically. This makes potential cross platform development easier
+* Fixed a bug that made it impossible to change skin families if the model has an external textures file (*T.mdl) (Thanks Marphy Black). See https://github.com/SamVanheer/HL_Tools/issues/57
+
 ### V2.1 Beta
 
 * Upgraded FMod sound system from FMod Ex to FMod Studio (Thanks Joël Troch)
