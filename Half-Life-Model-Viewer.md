@@ -19,6 +19,7 @@ Game configurations allow model viewer to access game content located in both th
 * Upgraded wxWidgets to 3.1.2
 * (For developers only) Reworked wxWidgets library dependency lookup to find the installation automatically. This makes potential cross platform development easier
 * Fixed a bug that made it impossible to change skin families if the model has an external textures file (*T.mdl) (Thanks Marphy Black). See https://github.com/SamVanheer/HL_Tools/issues/57
+* Compiled with Visual Studio 2017 targeting Windows XP with the v141_xp toolset
 
 ### V2.1 Beta
 
