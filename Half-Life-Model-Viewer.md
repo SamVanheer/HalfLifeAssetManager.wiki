@@ -14,6 +14,11 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.4 Beta
+
+* Increased far Z value from 4096 to 16777216 (2^24)
+* Changed how the view is centered after loading a model to avoid putting the camera very far away from the origin, making the model invisible
+
 ### V2.3 Beta
 
 * Increased maximum texture dimensions to 4096
