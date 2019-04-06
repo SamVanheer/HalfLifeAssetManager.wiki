@@ -14,6 +14,10 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.5 Beta
+
+* Added support for .dol files (PS2 Half-Life model format)
+
 ### V2.4 Beta
 
 * Increased far Z value from 4096 to 16777216 (2^24)
