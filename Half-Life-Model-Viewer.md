@@ -14,6 +14,10 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.6 Beta
+
+* Added readonly field to display pev->body value
+
 ### V2.5 Beta
 
 * Added support for .dol files (PS2 Half-Life model format)
