@@ -14,6 +14,11 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.7 Beta
+
+* Fixed Test Origins values not applying to correct axes (thanks Marphy Black)
+* Fixed viewmodel origin being off by 1 unit in the Z axis (thanks Marphy Black)
+
 ### V2.6 Beta
 
 * Added readonly field to display pev->body value
