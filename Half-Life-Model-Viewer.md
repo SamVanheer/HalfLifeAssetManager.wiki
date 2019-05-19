@@ -24,6 +24,8 @@ Game configurations allow model viewer to access game content located in both th
 * Enable scrollbars in control panels when part of the control panel cannot be seen
 * Changed checkbox layout for the Model Display panel to avoid creating a vertical scrollbar when there would otherwise be enough space
 * Set correct OpenGL options when drawing axes
+* Add check to prevent crash if framebuffer creation is not supported
+* Rework UV render to texture code to eliminate need to use framebuffer
 
 ### V2.7 Beta
 
