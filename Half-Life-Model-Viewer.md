@@ -18,8 +18,12 @@ Game configurations allow model viewer to access game content located in both th
 
 * Properly open the save file dialog for screenshots, provide different extensions and a default filename
 * Infer screenshot extension from selected filename. Supported extensions are listed here: https://docs.wxwidgets.org/3.0/classwx_image.html#a9416097f955a828243cba8431e7044d4
+* Default file format for screenshots is now PNG
 * Use OpenGL viewport size to read & save screenshots
 * Set pack alignment to 1 to prevent padding from skewing screenshot result
+* Enable scrollbars in control panels when part of the control panel cannot be seen
+* Changed checkbox layout for the Model Display panel to avoid creating a vertical scrollbar when there would otherwise be enough space
+* Set correct OpenGL options when drawing axes
 
 ### V2.7 Beta
 
