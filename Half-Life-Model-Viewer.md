@@ -14,7 +14,7 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
-### V2.8 Preview
+### V2.8 Beta
 
 * Properly open the save file dialog for screenshots, provide different extensions and a default filename
 * Infer screenshot extension from selected filename. Supported extensions are listed here: https://docs.wxwidgets.org/3.0/classwx_image.html#a9416097f955a828243cba8431e7044d4
