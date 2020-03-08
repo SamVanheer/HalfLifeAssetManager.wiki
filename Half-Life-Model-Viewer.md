@@ -14,6 +14,21 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.9 Alpha
+
+
+* The default name for textures in the "Export Texture" file selection dialog is now the name used by the model for that texture
+* Added "Import All Textures" button that will import all textures in a selected directory that match the name of the textures in the model
+* Added "Export All Textures" button that will export all textures to a selected directory
+* Added options to invert the horizontal and vertical dragging directions in the 3D view
+* Pressing F5 will reload the model, and reset all viewer state (saving viewer state is too complicated to change in 2.x)
+* Added "Reset Speed" button to the Sequences panel to reset animation speed to the default setting
+* The Origin preview settings in the Sequences panel are no longer preview settings; they now modify the root bone allowing you to directly edit the model origin. The input values now map directly to the underlying values, previously X mapped to Z and Z mapped to -X
+* Attachment origins can now be edited in the Attachments panel. The "vectors" variables have been removed from this panel because the data is obsolete and never used
+* Added the Hitboxes control panel; this panel allows you to view individual hitboxes and edit all of their data (which bone it's tied to, the hitgroup, and the bounding box)
+* Chrome textures can have an arbitrary size now (still needs engine support, only Sven Co-op supports it atm)
+* Replaced FMOD with OpenAL Soft & AudioFile for wav file loading to comply with FMOD non-commercial license clause 2 "FMOD Studio Engine is not distributed as part of a game engine or tool set;"
+
 ### V2.8 Beta
 
 * Properly open the save file dialog for screenshots, provide different extensions and a default filename
