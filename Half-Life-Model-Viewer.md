@@ -16,7 +16,7 @@ Game configurations allow model viewer to access game content located in both th
 
 ### V2.9 Alpha
 
-
+* HL_Tools project now uses C++17
 * The default name for textures in the "Export Texture" file selection dialog is now the name used by the model for that texture
 * Added "Import All Textures" button that will import all textures in a selected directory that match the name of the textures in the model
 * Added "Export All Textures" button that will export all textures to a selected directory
@@ -28,6 +28,9 @@ Game configurations allow model viewer to access game content located in both th
 * Added the Hitboxes control panel; this panel allows you to view individual hitboxes and edit all of their data (which bone it's tied to, the hitgroup, and the bounding box)
 * Chrome textures can have an arbitrary size now (still needs engine support, only Sven Co-op supports it atm)
 * Replaced FMOD with OpenAL Soft & AudioFile for wav file loading to comply with FMOD non-commercial license clause 2 "FMOD Studio Engine is not distributed as part of a game engine or tool set;"
+* Reworked studio model loading code to use exceptions for error handling. More information is now provided when an error occurs, which should help identify the cause of the problem (which file, which type of error, etc)
+* Reworked studio model data storage to use smart pointers, which helps eliminate the possibility of memory leaks if an error occurs during loading
+* Fixed off by one bug in sequence file saving code
 
 ### V2.8 Beta
 
