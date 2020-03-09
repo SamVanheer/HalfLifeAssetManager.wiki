@@ -32,6 +32,8 @@ Game configurations allow model viewer to access game content located in both th
 * Reworked studio model data storage to use smart pointers, which helps eliminate the possibility of memory leaks if an error occurs during loading
 * Fixed off by one bug in sequence file saving code (did not affect saved data, internal issue)
 * Forced the control panel area to be large enough to avoid creating vertical scrollbars
+* Updated CMake to use version 3.16, CMakeLists files now use more modern ways to define targets
+* Removed CString class (internal change, no change in program behavior)
 
 ### V2.8 Beta
 
