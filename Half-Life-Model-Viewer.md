@@ -34,6 +34,7 @@ Game configurations allow model viewer to access game content located in both th
 * Forced the control panel area to be large enough to avoid creating vertical scrollbars
 * Updated CMake to use version 3.16, CMakeLists files now use more modern ways to define targets
 * Removed CString class (internal change, no change in program behavior)
+* Added readonly textboxes containing QC strings for attachments and hitboxes
 
 ### V2.8 Beta
 
