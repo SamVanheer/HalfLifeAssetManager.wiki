@@ -27,7 +27,7 @@ Game configurations allow model viewer to access game content located in both th
 * Attachment origins can now be edited in the Attachments panel. The "vectors" variables have been removed from this panel because the data is obsolete and never used
 * Added the Hitboxes control panel; this panel allows you to view individual hitboxes and edit all of their data (which bone it's tied to, the hitgroup, and the bounding box)
 * Chrome textures can have an arbitrary size now (still needs engine support, only Sven Co-op supports it atm)
-* Replaced FMOD with OpenAL Soft & AudioFile for wav file loading to comply with FMOD non-commercial license clause 2 "FMOD Studio Engine is not distributed as part of a game engine or tool set;"
+* Replaced FMOD with OpenAL Soft, AudioFile for wav file loading & Xiph libogg, libvorbis and libvorbisfile for ogg voris file loading to comply with FMOD non-commercial license clause 2 "FMOD Studio Engine is not distributed as part of a game engine or tool set;"
 * Reworked studio model loading code to use exceptions for error handling. More information is now provided when an error occurs, which should help identify the cause of the problem (which file, which type of error, etc)
 * Reworked studio model data storage to use smart pointers, which helps eliminate the possibility of memory leaks if an error occurs during loading
 * Fixed off by one bug in sequence file saving code (did not affect saved data, internal issue)
@@ -35,6 +35,7 @@ Game configurations allow model viewer to access game content located in both th
 * Updated CMake to use version 3.16, CMakeLists files now use more modern ways to define targets
 * Removed CString class (internal change, no change in program behavior)
 * Added readonly textboxes containing QC strings for attachments and hitboxes
+* Refactored the codebase: all libraries have been merged into HLMV, the SpriteViewer project has been removed
 
 ### V2.8 Beta
 
