@@ -35,6 +35,9 @@ Game configurations allow model viewer to access game content located in both th
 * Updated CMake to use version 3.16, CMakeLists files now use more modern ways to define targets
 * Removed CString class (internal change, no change in program behavior)
 * Added readonly textboxes containing QC strings for attachments and hitboxes
+* Fixed typo in model flag "Rotate"
+* Reworked the Sequences panel animation speed controls to use a spin control which acts as a framerate control, with a maximum of x10 (previous limit was x5)
+* Tidied up the Sequences panel layout
 * Refactored the codebase: all libraries have been merged into HLMV, the SpriteViewer project has been removed
 
 ### V2.8 Beta
