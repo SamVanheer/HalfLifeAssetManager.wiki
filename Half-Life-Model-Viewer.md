@@ -44,6 +44,7 @@ Game configurations allow model viewer to access game content located in both th
 * Added "Is Looping" sequence info
 * Added "Looping Mode" sequence option
 * Added "Restart Sequence" button
+* Added Activity & Activity Weight sequence info (Activity name is based on SDK values; mods may use custom compilers to produce different activity names, which HLMV cannot access)
 * Refactored the codebase: all libraries have been merged into HLMV, the SpriteViewer project has been removed
 
 ### V2.8 Beta
