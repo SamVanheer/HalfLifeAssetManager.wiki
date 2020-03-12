@@ -39,6 +39,11 @@ Game configurations allow model viewer to access game content located in both th
 * Improved control panel layout to reduce overall size
 * Moved the origin and scale controls to a new "Model Data" control panel
 * Moved the crosshair and guidelines display options to the "Model Display" control panel
+* Fixed the Textures panel not listing meshes for textures used as alternates only (e.g. scientist hands)
+* Fixed the "Show Normals" option not showing the vertex normals stored in the model
+* Added "Is Looping" sequence info
+* Added "Looping Mode" sequence option
+* Added "Restart Sequence" button
 * Refactored the codebase: all libraries have been merged into HLMV, the SpriteViewer project has been removed
 
 ### V2.8 Beta
