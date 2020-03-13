@@ -30,6 +30,7 @@ Game configurations allow model viewer to access game content located in both th
 * Reworked studio model loading code to use exceptions for error handling. More information is now provided when an error occurs, which should help identify the cause of the problem (which file, which type of error, etc)
 * Reworked studio model data storage to use smart pointers, which helps eliminate the possibility of memory leaks if an error occurs during loading
 * Fixed off by one bug in sequence file saving code (did not affect saved data, internal issue)
+* Fixed texture ids being deleted during texture replacement when they were still being used
 * Pressing F5 will reload the model, and reset all viewer state (saving viewer state is too complicated to change in 2.x)
 * Implemented option to use a timer for frame logic. The timer based version has a much lower framerate but does not keep the CPU busy
 * The window position, size and whether the window is maximized are now saved and restored
@@ -60,6 +61,7 @@ Game configurations allow model viewer to access game content located in both th
 * Added "Export All Textures" button that will export all textures to a selected directory
 * Chrome textures can have an arbitrary size now (still needs engine support, only Sven Co-op supports it at the moment)
 * Fixed the mesh list not listing meshes for textures used as alternates only (e.g. scientist hands)
+* Added sliders and spinners to set the topcolor and bottomcolor values for textures that use `Dm_Base.bmp` or `Remap` hue alteration
 
 ##### Sequences
 * Added "Reset Speed" button to the Sequences panel to reset animation speed to the default setting
