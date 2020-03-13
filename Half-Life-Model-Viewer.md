@@ -31,6 +31,7 @@ Game configurations allow model viewer to access game content located in both th
 * Reworked studio model data storage to use smart pointers, which helps eliminate the possibility of memory leaks if an error occurs during loading
 * Fixed off by one bug in sequence file saving code (did not affect saved data, internal issue)
 * Pressing F5 will reload the model, and reset all viewer state (saving viewer state is too complicated to change in 2.x)
+* Implemented option to use a timer for frame logic. The timer based version has a much lower framerate but does not keep the CPU busy
 
 #### Options dialog
 * Added options to invert the horizontal and vertical dragging directions in the 3D view
