@@ -46,6 +46,9 @@ Game configurations allow model viewer to access game content located in both th
 * Added "Restart Sequence" button
 * Added Activity & Activity Weight sequence info (Activity name is based on SDK values; mods may use custom compilers to produce different activity names, which HLMV cannot access)
 * Added Duration sequence info
+* Removed the Fullscreen panel and moved the button to the main control bar next to "Reset Light Vector"
+* The fullscreen window now uses the same 3D view as the normal window enabling it to share state such as individual hitbox or attachment drawing
+* Added "Show Player Hitbox" option to draw a transparent green box showing the player hitbox (32x32x72)
 * Refactored the codebase: all libraries have been merged into HLMV, the SpriteViewer project has been removed
 
 ### V2.8 Beta
