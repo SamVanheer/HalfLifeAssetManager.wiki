@@ -16,40 +16,61 @@ Game configurations allow model viewer to access game content located in both th
 
 ### V2.9 Alpha
 
+#### Project level changes
 * HL_Tools project now uses C++17
-* The default name for textures in the "Export Texture" file selection dialog is now the name used by the model for that texture
-* Added "Import All Textures" button that will import all textures in a selected directory that match the name of the textures in the model
-* Added "Export All Textures" button that will export all textures to a selected directory
-* Added options to invert the horizontal and vertical dragging directions in the 3D view
-* Pressing F5 will reload the model, and reset all viewer state (saving viewer state is too complicated to change in 2.x)
-* Added "Reset Speed" button to the Sequences panel to reset animation speed to the default setting
-* The Origin preview settings in the Sequences panel are no longer preview settings; they now modify all root bones allowing you to directly edit the model origin. The input values now map directly to the underlying values, previously X mapped to Z and Z mapped to -X
-* Attachment origins can now be edited in the Attachments panel. The "vectors" variables have been removed from this panel because the data is obsolete and never used
-* Added the Hitboxes control panel; this panel allows you to view individual hitboxes and edit all of their data (which bone it's tied to, the hitgroup, and the bounding box)
-* Chrome textures can have an arbitrary size now (still needs engine support, only Sven Co-op supports it atm)
-* Replaced FMOD with OpenAL Soft, AudioFile for wav file loading & Xiph libogg, libvorbis and libvorbisfile for ogg voris file loading to comply with FMOD non-commercial license clause 2 "FMOD Studio Engine is not distributed as part of a game engine or tool set;"
+* Refactored the codebase: all libraries have been merged into HLMV, the SpriteViewer project has been removed
+* Updated CMake to use version 3.16, CMakeLists files now use more modern ways to define targets
+* Removed CString class (internal change, no change in program behavior)
+* Removed app system (previously used to load libraries)
+* Removed obsolete types and constants
+
+#### General
+* The fullscreen window now uses the same 3D view as the normal window enabling it to share state such as individual hitbox or attachment drawing
+* Replaced FMOD with OpenAL Soft, AudioFile for wav file loading & Xiph libogg, libvorbis and libvorbisfile for Ogg Vorbis file loading to comply with FMOD non-commercial license clause 2 "FMOD Studio Engine is not distributed as part of a game engine or tool set;"
 * Reworked studio model loading code to use exceptions for error handling. More information is now provided when an error occurs, which should help identify the cause of the problem (which file, which type of error, etc)
 * Reworked studio model data storage to use smart pointers, which helps eliminate the possibility of memory leaks if an error occurs during loading
 * Fixed off by one bug in sequence file saving code (did not affect saved data, internal issue)
-* Updated CMake to use version 3.16, CMakeLists files now use more modern ways to define targets
-* Removed CString class (internal change, no change in program behavior)
-* Added readonly textboxes containing QC strings for attachments and hitboxes
-* Fixed typo in model flag "Rotate"
-* Reworked the Sequences panel animation speed controls to use a spin control which acts as a framerate control, with a maximum of x10 (previous limit was x5). Pressing the up or down buttons, or using the up or down arrow keys will adjust the framerate by 0.1 second, pressing page up or page down adjusts by 1 second
+* Pressing F5 will reload the model, and reset all viewer state (saving viewer state is too complicated to change in 2.x)
+
+#### Options dialog
+* Added options to invert the horizontal and vertical dragging directions in the 3D view
+
+#### Control panels
 * Improved control panel layout to reduce overall size
+* Added readonly textboxes containing QC strings for attachments and hitboxes
 * Moved the origin and scale controls to a new "Model Data" control panel
+    * The Origin preview settings are no longer preview settings; they now modify all root bones allowing you to directly edit the model origin. The input values now map directly to the underlying values, previously X mapped to Z and Z mapped to -X
 * Moved the crosshair and guidelines display options to the "Model Display" control panel
-* Fixed the Textures panel not listing meshes for textures used as alternates only (e.g. scientist hands)
+* Removed the Fullscreen panel and moved the button to the main control bar next to "Reset Light Vector"
+
+##### Model Display
 * Fixed the "Show Normals" option not showing the vertex normals stored in the model
-* Added "Is Looping" sequence info
+* Added "Show Player Hitbox" option to draw a transparent green box showing the player hitbox (32x32x72)
+
+##### Global flags
+* Fixed typo in model flag "Rotate"
+
+##### Textures
+* The default name for textures in the "Export Texture" file selection dialog is now the name used by the model for that texture
+* Added "Import All Textures" button that will import all textures in a selected directory that match the name of the textures in the model
+* Added "Export All Textures" button that will export all textures to a selected directory
+* Chrome textures can have an arbitrary size now (still needs engine support, only Sven Co-op supports it at the moment)
+* Fixed the mesh list not listing meshes for textures used as alternates only (e.g. scientist hands)
+
+##### Sequences
+* Added "Reset Speed" button to the Sequences panel to reset animation speed to the default setting
 * Added "Looping Mode" sequence option
 * Added "Restart Sequence" button
-* Added Activity & Activity Weight sequence info (Activity name is based on SDK values; mods may use custom compilers to produce different activity names, which HLMV cannot access)
 * Added Duration sequence info
-* Removed the Fullscreen panel and moved the button to the main control bar next to "Reset Light Vector"
-* The fullscreen window now uses the same 3D view as the normal window enabling it to share state such as individual hitbox or attachment drawing
-* Added "Show Player Hitbox" option to draw a transparent green box showing the player hitbox (32x32x72)
-* Refactored the codebase: all libraries have been merged into HLMV, the SpriteViewer project has been removed
+* Added "Is Looping" sequence info
+* Added Activity & Activity Weight sequence info (Activity name is based on SDK values; mods may use custom compilers to produce different activity names, which HLMV cannot access)
+* Reworked the animation speed controls to use a spin control which acts as a framerate control, with a maximum of x10 (previous limit was x5). Pressing the up or down buttons, or using the up or down arrow keys will adjust the framerate by 0.1 second, pressing page up or page down adjusts by 1 second
+
+##### Attachments
+* Attachment origins can now be edited in the Attachments panel. The "vectors" variables have been removed from this panel because the data is obsolete and never used
+
+##### Hitboxes
+* Added the Hitboxes control panel; this panel allows you to view individual hitboxes and edit all of their data (which bone it's tied to, the hitgroup, and the bounding box)
 
 ### V2.8 Beta
 
