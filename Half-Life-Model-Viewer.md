@@ -34,6 +34,7 @@ Game configurations allow model viewer to access game content located in both th
 * Implemented option to use a timer for frame logic. The timer based version has a much lower framerate but does not keep the CPU busy
 * The window position, size and whether the window is maximized are now saved and restored
 * The current camera and control panel are now saved and restored
+* Added support for Counter-Strike 9 way blends
 
 #### Options dialog
 * Added options to invert the horizontal and vertical dragging directions in the 3D view
@@ -68,6 +69,7 @@ Game configurations allow model viewer to access game content located in both th
 * Added "Is Looping" sequence info
 * Added Activity & Activity Weight sequence info (Activity name is based on SDK values; mods may use custom compilers to produce different activity names, which HLMV cannot access)
 * Reworked the animation speed controls to use a spin control which acts as a framerate control, with a maximum of x10 (previous limit was x5). Pressing the up or down buttons, or using the up or down arrow keys will adjust the framerate by 0.1 second, pressing page up or page down adjusts by 1 second
+* Added sliders and spinners to control the blending values
 
 ##### Attachments
 * Attachment origins can now be edited in the Attachments panel. The "vectors" variables have been removed from this panel because the data is obsolete and never used
