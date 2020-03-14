@@ -26,7 +26,7 @@ Game configurations allow model viewer to access game content located in both th
 * Set floating point behavior to strict to ensure floating point operations such as texture color hue alteration works properly
 
 #### General
-* The fullscreen window now uses the same 3D view as the normal window enabling it to share state such as individual hitbox or attachment drawing
+* The fullscreen window now uses the same 3D view as the normal window enabling it to share state such as individual hitbox or attachment drawing, as well as background textures
 * Replaced FMOD with OpenAL Soft, AudioFile for wav file loading & Xiph libogg, libvorbis and libvorbisfile for Ogg Vorbis file loading to comply with FMOD non-commercial license clause 2 "FMOD Studio Engine is not distributed as part of a game engine or tool set;"
 * Reworked studio model loading code to use exceptions for error handling. More information is now provided when an error occurs, which should help identify the cause of the problem (which file, which type of error, etc)
 * Reworked studio model data storage to use smart pointers, which helps eliminate the possibility of memory leaks if an error occurs during loading
