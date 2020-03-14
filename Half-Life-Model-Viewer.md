@@ -14,7 +14,7 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
-### V2.9 Alpha
+### V2.9 Beta
 
 #### Project level changes
 * HL_Tools project now uses C++17
