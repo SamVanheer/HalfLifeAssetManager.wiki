@@ -33,12 +33,12 @@ Game configurations allow model viewer to access game content located in both th
 * Fixed off by one bug in sequence file saving code (did not affect saved data, internal issue)
 * Fixed texture ids being deleted during texture replacement when they were still being used
 * Pressing F5 will reload the model, and reset all viewer state (saving viewer state is too complicated to change in 2.x)
-* Implemented option to use a timer for frame logic. The timer based version has a much lower framerate but does not keep the CPU busy
 * The window position, size and whether the window is maximized are now saved and restored
 * The current camera and control panel are now saved and restored
 * Added support for Counter-Strike 9 way blends
 
 #### Options dialog
+* Implemented option to use a timer for frame logic. The timer based version has a much lower framerate but does not keep the CPU busy
 * Added options to invert the horizontal and vertical dragging directions in the 3D view
 
 #### Control panels
