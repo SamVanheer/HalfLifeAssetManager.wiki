@@ -23,6 +23,7 @@ Game configurations allow model viewer to access game content located in both th
 * Removed CString class (internal change, no change in program behavior)
 * Removed app system (previously used to load libraries)
 * Removed obsolete types and constants
+* Set floating point behavior to strict to ensure floating point operations such as texture color hue alteration works properly
 
 #### General
 * The fullscreen window now uses the same 3D view as the normal window enabling it to share state such as individual hitbox or attachment drawing
