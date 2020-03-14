@@ -62,7 +62,7 @@ Game configurations allow model viewer to access game content located in both th
 * Added "Export All Textures" button that will export all textures to a selected directory
 * Chrome textures can have an arbitrary size now (still needs engine support, only Sven Co-op supports it at the moment)
 * Fixed the mesh list not listing meshes for textures used as alternates only (e.g. scientist hands)
-* Added sliders and spinners to set the topcolor and bottomcolor values for textures that use `Dm_Base.bmp` or `Remap` hue alteration
+* Added sliders and spinners to set the topcolor and bottomcolor values for textures that use `Dm_Base.bmp` or `Remap` hue alteration. This also includes a read-only textbox containing the integer value used for `pev->colormap`
 
 ##### Sequences
 * Added "Reset Speed" button to the Sequences panel to reset animation speed to the default setting
