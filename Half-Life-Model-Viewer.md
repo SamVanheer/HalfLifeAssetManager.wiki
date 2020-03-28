@@ -36,6 +36,7 @@ Game configurations allow model viewer to access game content located in both th
 * The window position, size and whether the window is maximized are now saved and restored
 * The current camera and control panel are now saved and restored
 * Added support for Counter-Strike 9 way blends
+* The Shift + Mouse drag translation operation directions now work like they did in Jed's Model Viewer and earlier by default
 
 #### Options dialog
 * Implemented option to use a timer for frame logic. The timer based version has a much lower framerate but does not keep the CPU busy
