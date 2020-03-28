@@ -52,6 +52,7 @@ Game configurations allow model viewer to access game content located in both th
 ##### Model Display
 * Fixed the "Show Normals" option not showing the vertex normals stored in the model
 * Added "Show Player Hitbox" option to draw a transparent green box showing the player hitbox (32x32x72)
+* Added buttons to center model on origin and to align on ground using the bounding box minimum from either the `idle` sequence if it exists, or the first sequence if there is no `idle` sequence
 
 ##### Global flags
 * Fixed typo in model flag "Rotate"
