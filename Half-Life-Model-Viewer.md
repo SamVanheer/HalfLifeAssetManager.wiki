@@ -14,6 +14,13 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.9 Beta 002
+
+* Added buttons to the File menu to load the previous and next models in the directory that the current model is located in. These buttons are hotkeyed to the arrow LEFT and RIGHT keys respectively
+* The save model dialog is now initialized to the directory and name of the model that is being saved
+* Improved texture file detection (*T.mdl); attempting to load a texture file will now show an error with appropriate information instead of loading the file as an empty model
+    * Texture files are identified by their lack of a model name in the studiohdr_t::name field
+
 ### V2.9 Beta
 
 #### Project level changes
