@@ -14,6 +14,10 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.9 Beta 003
+
+* Improved UTF8 filename support to allow loading and saving files that have Unicode characters in their paths, as well as UTF8 character handling in the settings file parser
+
 ### V2.9 Beta 002
 
 * Added buttons to the File menu to load the previous and next models in the directory that the current model is located in. These buttons are hotkeyed to the arrow LEFT and RIGHT keys respectively. These actions will wrap around if they reach the beginning or end of the list of files in a directory
