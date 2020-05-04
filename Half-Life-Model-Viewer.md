@@ -14,6 +14,11 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.9 Beta 004
+
+* Made sure the window position & size is restored before setting the maximized property to ensure the window is restored to the correct display when using multiple displays
+* Removed Refresh() call in C3DView::MouseEvents to fix animation framerate issue while interacting with the mouse
+
 ### V2.9 Beta 003
 
 * Improved UTF8 filename support to allow loading and saving files that have Unicode characters in their paths, as well as UTF8 character handling in the settings file parser
