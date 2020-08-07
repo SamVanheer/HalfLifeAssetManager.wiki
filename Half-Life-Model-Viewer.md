@@ -18,6 +18,15 @@ Game configurations allow model viewer to access game content located in both th
 
 * Made sure the window position & size is restored before setting the maximized property to ensure the window is restored to the correct display when using multiple displays
 * Removed Refresh() call in C3DView::MouseEvents to fix animation framerate issue while interacting with the mouse
+* Made sequence event info panel panel grow to fit options string
+* Fixed incorrect grid column index for event info panel
+* Reworked save model feature to use separate dialog
+* Reworked SaveStudioModel function to use exceptions for error reporting
+* Added option to correct sequence group filenames embedded in main model on save
+* Disabled GL_BLEND when drawing background texture to avoid leaking additive rendering state from additive textures
+* Ensured correct wxImage constructor overload is selected
+* Made image copying code easier to read
+* Ensured background images load correctly if image width is not a multiple of 4
 
 ### V2.9 Beta 003
 
