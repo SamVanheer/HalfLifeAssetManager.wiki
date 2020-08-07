@@ -22,7 +22,7 @@ Game configurations allow model viewer to access game content located in both th
 * Fixed incorrect grid column index for event info panel
 * Reworked save model feature to use separate dialog
 * Reworked SaveStudioModel function to use exceptions for error reporting
-* Added option to correct sequence group filenames embedded in main model on save
+* Added option to correct sequence group filenames embedded in main model on save (setting will be remembered)
 * Disabled GL_BLEND when drawing background texture to avoid leaking additive rendering state from additive textures
 * Ensured correct wxImage constructor overload is selected
 * Made image copying code easier to read
