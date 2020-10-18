@@ -14,6 +14,10 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.9 Beta 005
+
+* Added fallback for the soundsystem when no audio device is available
+
 ### V2.9 Beta 004
 
 * Made sure the window position & size is restored before setting the maximized property to ensure the window is restored to the correct display when using multiple displays
