@@ -16,7 +16,7 @@ Game configurations allow model viewer to access game content located in both th
 
 ### V2.9 Beta 005
 
-* Added fallback for the soundsystem when no audio device is available
+* It is no longer an error to have no audio device (speakers, headphones, etc) available
 
 ### V2.9 Beta 004
 
