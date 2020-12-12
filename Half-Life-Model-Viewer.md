@@ -14,6 +14,65 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V3.0 Alpha
+
+#### Project wide changes
+
+* Replaced wxWidgets GUI library with Qt
+* Multiple assets can now be loaded at the same time and are accessible through tabs
+* Generalized asset management to support file types other than Studiomodel version 10 (work in progress)
+* Undo/redo support (work in progress)
+* Standardized source code conventions (work in progress):
+    * Header file extensions: .hpp
+    * `#pragma once` instead of include guards
+    * Simplified naming scheme for types and variables:
+        * Type names, constants, global and public member variables: Pascal case
+        * Private and protected member variables: lower camel case, prefixed with underscore
+    * No mutable global variables (work in progress)
+ 
+#### Control panels
+
+* The main control bar, which contained camera, fullscreen and light vector controls has been removed. FPS and drawn polygons info is now displayed above the control panel area. Camera and light vector controls will be moved to another panels and fullscreen is a menu button. This allows control panels to use the full width of the program window
+* The frame playback controls have been moved from the Sequences panel to its own separate area below the control panel area. This includes the current frame, speed, play/pause, restart and frame skip buttons
+* Control panel height has been optimized to use as little space as possible to ensure controls are still visible on low resolution displays. testing is required to verify that this does indeed work as intended
+
+##### Sequences
+
+* The panel layout has been greatly simplified due to many controls being moved to a separate area
+
+##### Body Parts
+
+* All bone controller settings have been added to the Body Parts panel and can be modified. Modifications are displayed in real-time for the current model. This includes the bone that the controller is attached to, the range it operates on, the controller index and which linear or rotational axis it affects
+* Fixed a bug that caused the submodel combo box to always reset to the first value when changing the selected body
+* Moved model info text to its own panel called Model Info
+
+##### Textures
+
+* The UV map export has been reworked to allow the user to configure the image being generated for export:
+    * Output format: When selecting a filename to save the UV map to the user can select a format as well. All image formats supported by Qt are available: https://doc.qt.io/qt-5/qimage.html#reading-and-writing-image-files
+    * Image scale: the image scale can be configured as a percentage value of the original image to allow for greater resolution
+    * UV Line Width: the width of the UV lines can be configured to make them more visible
+    * Overlay on texture: the UV map can be overload on top of the original texture
+    * Anti-alias lines: Anti-aliasing smooths the lines
+    * Add alpha channel: An alpha channel is added. If the image format supports alpha channels it will be included
+* The UV line width can be configured for normal UV map display as well
+
+##### Bones
+
+* Added a checkbox to toggle bone highlight drawing
+* Made bone settings editable. Note: settings pertaining to position and rotation are in relative space, relative to the bone parent
+
+##### Attachments
+
+* Added a checkbox to toggle attachment highlight drawing
+* Made attachment settings editable. Note: settings pertaining to position are in relative space, relative to the bone parent
+* The attachment name is no longer red when empty. Instead the text `(empty)` is drawn in a light gray color
+
+##### Hitboxes
+
+* Added a checkbox to toggle hitbox highlight drawing
+* Made hitbox settings editable. Note: settings pertaining to size  are in relative space, relative to the bone parent
+
 ### V2.9 Beta 005
 
 * It is no longer an error to have no audio device (speakers, headphones, etc) available
