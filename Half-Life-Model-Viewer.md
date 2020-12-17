@@ -21,7 +21,7 @@ Game configurations allow model viewer to access game content located in both th
 * Replaced wxWidgets GUI library with Qt
 * Multiple assets can now be loaded at the same time and are accessible through tabs
 * Generalized asset management to support file types other than Studiomodel version 10 (work in progress)
-* Undo/redo support (work in progress)
+* Undo/redo support
 * Standardized source code conventions (work in progress):
     * Header file extensions: .hpp
     * `#pragma once` instead of include guards
@@ -35,6 +35,7 @@ Game configurations allow model viewer to access game content located in both th
 * The main control bar, which contained camera, fullscreen and light vector controls has been removed. FPS and drawn polygons info is now displayed above the control panel area. Camera and light vector controls will be moved to another panels and fullscreen is a menu button. This allows control panels to use the full width of the program window
 * The frame playback controls have been moved from the Sequences panel to its own separate area below the control panel area. This includes the current frame, speed, play/pause, restart and frame skip buttons
 * Control panel height has been optimized to use as little space as possible to ensure controls are still visible on low resolution displays. testing is required to verify that this does indeed work as intended
+* The Global Flags panel has been merged into the Model Data panel
 
 ##### Sequences
 
