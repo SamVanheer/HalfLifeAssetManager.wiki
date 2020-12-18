@@ -29,6 +29,12 @@ Game configurations allow model viewer to access game content located in both th
         * Type names, constants, global and public member variables: Pascal case
         * Private and protected member variables: lower camel case, prefixed with underscore
     * No mutable global variables (work in progress)
+
+#### Menus
+
+* Added "Unload Background Texture" command
+* Added Assets menu containing asset type-specific actions
+* Added "Previous Camera" and "Next Camera" actions to cycle between cameras. These also have keyboard shortcuts (CTRL+U and CTRL+I respectively)
  
 #### Control panels
 
@@ -36,6 +42,7 @@ Game configurations allow model viewer to access game content located in both th
 * The frame playback controls have been moved from the Sequences panel to its own separate area below the control panel area. This includes the current frame, speed, play/pause, restart and frame skip buttons
 * Control panel height has been optimized to use as little space as possible to ensure controls are still visible on low resolution displays. testing is required to verify that this does indeed work as intended
 * The Global Flags panel has been merged into the Model Data panel
+* Added new panel: Cameras. This panel lists all available cameras for an asset and allows switching between them. Additionally, the field of view setting has been moved from Model Display to this panel, associated with the camera it belongs to
 
 ##### Sequences
 
