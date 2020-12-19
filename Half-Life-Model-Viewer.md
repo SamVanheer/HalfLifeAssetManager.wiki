@@ -29,6 +29,8 @@ Game configurations allow model viewer to access game content located in both th
         * Type names, constants, global and public member variables: Pascal case
         * Private and protected member variables: lower camel case, prefixed with underscore
     * No mutable global variables (work in progress)
+* The maximum framerate is a bit lower than version 2 due to limitations on how often the window can be updated. With more updates on the graphics code stable 100 FPS should be perfectly possible, currently the framerate is still fairly good but may be affected by larger models, different hardware, etc, due to the use of OpenGL immediate mode. More work will be done to improve this
+* Added the option to autodetect viewmodels. When enabled, any model whose filename starts with `v_` will default to the first person camera
 
 #### Menus
 
@@ -64,6 +66,12 @@ Game configurations allow model viewer to access game content located in both th
     * Anti-alias lines: Anti-aliasing smooths the lines
     * Add alpha channel: An alpha channel is added. If the image format supports alpha channels it will be included
 * The UV line width can be configured for normal UV map display as well
+* It is now possible to import textures from and export textures to any supported image format. See here for a list of formats supported by Qt: https://doc.qt.io/qt-5/qimage.html#reading-and-writing-image-files
+
+    Note that if a texture being imported is not an indexed 8 bit image it will be converted. Conversion may cause a loss of color depth.
+    Additionally textures exported as bmp will be exported as an RGB32 image, so importing them again will result in conversion back to indexed 8 bit. This doesn't seem to cause a loss in color depth (since the number of colors remains the same), but performing the same operations using jpg instead does cause a loss of depth on import.
+
+    For best results users should manually convert images in image editing programs to avoid problems like this, but basic cases should work fine using built-in conversion.
 
 ##### Bones
 
