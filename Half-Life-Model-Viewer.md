@@ -29,6 +29,7 @@ Game configurations allow model viewer to access game content located in both th
         * Type names, constants, global and public member variables: Pascal case
         * Private and protected member variables: lower camel case, prefixed with underscore
     * No mutable global variables (work in progress)
+* Removed cvar system
 * The maximum framerate is a bit lower than version 2 due to limitations on how often the window can be updated. With more updates on the graphics code stable 100 FPS should be perfectly possible, currently the framerate is still fairly good but may be affected by larger models, different hardware, etc, due to the use of OpenGL immediate mode. More work will be done to improve this
 * Added the option to autodetect viewmodels. When enabled, any model whose filename starts with `v_` will default to the first person camera
 
