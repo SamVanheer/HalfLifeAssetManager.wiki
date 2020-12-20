@@ -31,7 +31,11 @@ Game configurations allow model viewer to access game content located in both th
     * No mutable global variables (work in progress)
 * Removed cvar system
 * The maximum framerate is a bit lower than version 2 due to limitations on how often the window can be updated. With more updates on the graphics code stable 100 FPS should be perfectly possible, currently the framerate is still fairly good but may be affected by larger models, different hardware, etc, due to the use of OpenGL immediate mode. More work will be done to improve this
+
+#### Studiomodel
+
 * Added the option to autodetect viewmodels. When enabled, any model whose filename starts with `v_` will default to the first person camera
+* Added ground texture scrolling. The texture scrolls at the ground speed set by the animation, which is the length of the linear movement vector.
 
 #### Options Dialog
 
@@ -51,6 +55,10 @@ Game configurations allow model viewer to access game content located in both th
 * Control panel height has been optimized to use as little space as possible to ensure controls are still visible on low resolution displays. testing is required to verify that this does indeed work as intended
 * The Global Flags panel has been merged into the Model Data panel
 * Added new panel: Cameras. This panel lists all available cameras for an asset and allows switching between them. Additionally, the field of view setting has been moved from Model Display to this panel, associated with the camera it belongs to
+
+##### Model Display
+
+* Added ground texture size setting. This setting determines the tile size of the ground texture, in units. This allows the texture to repeat instead of stretching to cover the ground.
 
 ##### Sequences
 
