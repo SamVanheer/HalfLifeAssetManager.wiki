@@ -32,6 +32,11 @@ Game configurations allow model viewer to access game content located in both th
 * The maximum framerate is a bit lower than version 2 due to limitations on how often the window can be updated. With more updates on the graphics code stable 100 FPS should be perfectly possible, currently the framerate is still fairly good but may be affected by larger models, different hardware, etc, due to the use of OpenGL immediate mode. More work will be done to improve this
 * Added the option to autodetect viewmodels. When enabled, any model whose filename starts with `v_` will default to the first person camera
 
+#### Options Dialog
+
+* Navigation uses a tree with categories and category entries. This allows grouping related options together without putting them all on the same page.
+* Moved "Power Of 2 Textures" option from the General page to the Textures Panel.
+
 #### Menus
 
 * Added "Unload Background Texture" command
@@ -72,6 +77,8 @@ Game configurations allow model viewer to access game content located in both th
     Additionally textures exported as bmp will be exported as an RGB32 image, so importing them again will result in conversion back to indexed 8 bit. This doesn't seem to cause a loss in color depth (since the number of colors remains the same), but performing the same operations using jpg instead does cause a loss of depth on import.
 
     For best results users should manually convert images in image editing programs to avoid problems like this, but basic cases should work fine using built-in conversion.
+* Added "Power Of 2 Textures" option. When changed all textures are re-uploaded with the new setting, which can affect texture blending and pixelation.
+* Added "Filter Textures" option. When enabled linear filtering is used, when disabled nearest filtering is used.
 
 ##### Bones
 
