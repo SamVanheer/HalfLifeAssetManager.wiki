@@ -81,6 +81,7 @@ Game configurations allow model viewer to access game content located in both th
 * Added "Power Of 2 Textures" option. When changed all textures are re-uploaded with the new setting, which can affect texture blending and pixelation.
 * Added "Filter Textures" option. When enabled linear filtering is used, when disabled nearest filtering is used.
 * Added "Flat Shade" texture flag. This is set by the compiler for chrome textures but was not provided in model viewer. It can now be set separately.
+* Added edit box to change the name of a texture.
 
 ##### Bones
 
