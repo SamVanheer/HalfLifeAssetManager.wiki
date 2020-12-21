@@ -34,8 +34,16 @@ Game configurations allow model viewer to access game content located in both th
 
 #### Studiomodel
 
-* Added the option to autodetect viewmodels. When enabled, any model whose filename starts with `v_` will default to the first person camera
+* Fixed the coordinate system so that all positions and angles work on the correct axes. The coordinate system as used by model viewer from its first incarnation up until now rotated the world instead of applying a view matrix, which resulted in incorrect calculations elsewhere.
+    * Fixed the studio model renderer inverting the view right vector when calculating chrome. This still worked because the coordinate system was broken.
+* Added the option to autodetect viewmodels. When enabled, any model whose filename starts with `v_` will default to the first person camera.
 * Added ground texture scrolling. The texture scrolls at the ground speed set by the animation, which is the length of the linear movement vector.
+
+##### Cameras
+
+* The Arc Ball camera (previously called "Free View") now orbits around the target position instead of the world origin. This position is calculated based on the size of the model and centers the camera on it. As before, holding Shift while dragging with the left mouse button moves the camera in the YZ plane. This means dragging left and right moves the model left and right, dragging up and down moves the model up and down.
+* A new camera has been added: Free Look. This camera starts at the same position as the Arc Ball camera but moves freely in the world. Dragging with the left mouse button turns the camera, allowing you to move around and view the model from angles that the Arc Ball camera cannot reach. Holding Shift while dragging with the left mouse button moves the camera left, right, up and down.
+* The First Person camera works as before. The field of view setting can now be found in the Cameras panel.
 
 #### Options Dialog
 
@@ -54,7 +62,7 @@ Game configurations allow model viewer to access game content located in both th
 * The frame playback controls have been moved from the Sequences panel to its own separate area below the control panel area. This includes the current frame, speed, play/pause, restart and frame skip buttons
 * Control panel height has been optimized to use as little space as possible to ensure controls are still visible on low resolution displays. testing is required to verify that this does indeed work as intended
 * The Global Flags panel has been merged into the Model Data panel
-* Added new panel: Cameras. This panel lists all available cameras for an asset and allows switching between them. Additionally, the field of view setting has been moved from Model Display to this panel, associated with the camera it belongs to
+* Added new panel: Cameras. This panel lists all available cameras for an asset and allows switching between them. Additionally, the field of view setting has been moved from Model Display to this panel, associated with the camera it belongs to.
 
 ##### Model Display
 
