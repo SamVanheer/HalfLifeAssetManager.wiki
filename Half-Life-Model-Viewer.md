@@ -63,6 +63,8 @@ Game configurations allow model viewer to access game content located in both th
 * Control panel height has been optimized to use as little space as possible to ensure controls are still visible on low resolution displays. testing is required to verify that this does indeed work as intended
 * The Global Flags panel has been merged into the Model Data panel
 * Added new panel: Cameras. This panel lists all available cameras for an asset and allows switching between them. Additionally, the field of view setting has been moved from Model Display to this panel, associated with the camera it belongs to.
+* Added new panel: Lighting. This panel lists all available lights in the scene for an asset and allows changing lighting parameters.
+    * Currently only the "Sky Light" light is available. This is the light that was used in previous versions of model viewer. The light vector controls that used CTRL+ left mouse dragging are now available as 2 angle dials for the X and Y axes, which control the light angles. These work much like Hammer's angle dials do: an X value of 270 (the initial value) points the light straight down. The Y value is the yaw angle.
 
 ##### Model Display
 
