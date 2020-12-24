@@ -38,6 +38,8 @@ Game configurations allow model viewer to access game content located in both th
     * Fixed the studio model renderer inverting the view right vector when calculating chrome. This still worked because the coordinate system was broken.
 * Added the option to autodetect viewmodels. When enabled, any model whose filename starts with `v_` will default to the first person camera.
 * Added ground texture scrolling. The texture scrolls at the ground speed set by the animation, which is the length of the linear movement vector.
+* Moved lighting controls from CTRL + left mouse button drag to its own panel. 2 dials allow changing the X and Y axis angles to adjust the lighting vector.
+* Reworked the compiler and decompiler frontends to use a single dialog design and to add the command line options for vanilla studiomdl as convenience settings. The executable paths can be configured from this dialog as well, eliminating the need to go to the Options dialog first.
 
 ##### Cameras
 
