@@ -96,9 +96,10 @@ Game configurations allow model viewer to access game content located in both th
 * It is now possible to import textures from and export textures to any supported image format. See here for a list of formats supported by Qt: https://doc.qt.io/qt-5/qimage.html#reading-and-writing-image-files
 
     Note that if a texture being imported is not an indexed 8 bit image it will be converted. Conversion may cause a loss of color depth.
-    Additionally textures exported as bmp will be exported as an RGB32 image, so importing them again will result in conversion back to indexed 8 bit. This doesn't seem to cause a loss in color depth (since the number of colors remains the same), but performing the same operations using jpg instead does cause a loss of depth on import.
 
     For best results users should manually convert images in image editing programs to avoid problems like this, but basic cases should work fine using built-in conversion.
+
+    Additionally textures exported as any format that supports indexed 8 bit with a palette should retain the palette, with index-specific colors intact (e.g. transparent color for masked textures).
 * Added "Power Of 2 Textures" option. When changed all textures are re-uploaded with the new setting, which can affect texture blending and pixelation.
 * Added "Filter Textures" option. When enabled linear filtering is used, when disabled nearest filtering is used.
 * Added "Flat Shade" texture flag. This is set by the compiler for chrome textures but was not provided in model viewer. It can now be set separately.
