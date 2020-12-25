@@ -101,10 +101,10 @@ Game configurations allow model viewer to access game content located in both th
     For best results users should manually convert images in image editing programs to avoid problems like this, but basic cases should work fine using built-in conversion.
 
     Additionally textures exported as any format that supports indexed 8 bit with a palette should retain the palette, with index-specific colors intact (e.g. transparent color for masked textures).
-* Added "Filter Textures" option. When enabled linear filtering is used, when disabled nearest filtering is used. This option is initialized with the default setting configured in the options dialog and does not change when that setting changes. Only newly loaded assets will use the new setting automatically to preserve asset-specific settings.
+* Added texture filters options. Texture minifying and magnifying settings can be switched between point (pixel-perfect) and linear (interpolated). Mipmap settings can be switched between none (mipmapping disabled), point (pixel-perfect) and linear (interpolated). These options are initialized with the default settings configured in the options dialog and do not change when those settings change. Only newly loaded assets will use the new settings automatically to preserve asset-specific settings.
 * Added "Power Of 2 Textures" option. When changed all textures are re-uploaded with the new setting, which can affect texture blending and pixelation. This option is initialized with the default setting configured in the options dialog and does not change when that setting changes. Only newly loaded assets will use the new setting automatically to preserve asset-specific settings.
 * Added "Flat Shade" texture flag. This is set by the compiler for chrome textures but was not provided in model viewer. It can now be set separately.
-* Added "Mipmaps" texture flag. This enables mipmap generation. Mipmap generation is not yet performed by model viewer.
+* Added "Mipmaps" texture flag. This enables mipmap generation. Mipmaps are only used when the mipmap filter is set to any option other than none.
 * Added edit box to change the name of a texture.
 
 ##### Bones
