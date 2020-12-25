@@ -32,6 +32,7 @@ Game configurations allow model viewer to access game content located in both th
 * Removed cvar system
 * The maximum framerate is a bit lower than version 2 due to limitations on how often the window can be updated. With more updates on the graphics code stable 100 FPS should be perfectly possible, currently the framerate is still fairly good but may be affected by larger models, different hardware, etc, due to the use of OpenGL immediate mode. More work will be done to improve this.
 * Implemented drag 'n drop support for multiple files. A single drop action that contains multiple local file URLs will open each file in its own tab, provided the file format is supported.
+* Added File List dock panel. This panel lists the files in the active game configuration's game directory and allows opening of files in the viewer.
 
 #### Studiomodel
 
