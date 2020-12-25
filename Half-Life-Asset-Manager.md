@@ -1,5 +1,10 @@
 Half-Life Asset Manager is a brand new tool based on Half-Life Model Viewer 2. Unlike Half-Life Model Viewer this tool is designed to support multiple asset types. This allows the tool to be updated to support other Half-life 1 assets in the future.
 
+##Minimum requirements
+
+Operating system: Windows 7 or newer
+OpenGL version: 3 or newer
+
 ## Download
 
 See the releases for a download link: https://github.com/Solokiller/HL_Tools/releases
