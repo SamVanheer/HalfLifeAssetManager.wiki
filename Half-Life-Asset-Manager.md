@@ -11,6 +11,20 @@ The change in executable name also has the advantage that associations with `HLM
 
 See the releases for a download link: https://github.com/Solokiller/HL_Tools/releases
 
+## Installation
+
+The installer will take care of most of the installation process. Simply run the installer, change the install location if desired, choose which file extensions to associate the program with, and the installer will do the rest.
+
+If you already have file associations set up for one or more of the file types supported by Half-Life Asset Manager then you can manually change the association in the [control panel](https://www.thewindowsclub.com/change-file-associations-windows).
+
+## Uninstalling
+
+To uninstall Half-Life Asset Manager, simply run the program `maintenancetool.exe` located in the Half-Life Asset Manager install directory. Choose the option "Uninstall all components" to uninstall the program.
+
+## Updating
+
+To update Half-Life Model Viewer, first uninstall the current version and then install the new version. User configuration files are not removed by the uninstaller so you will not lose any settings.
+
 ## Options
 
 Asset manager provides a number of options that allow for customization and enables it to provide a more complete representation of the assets it has.
