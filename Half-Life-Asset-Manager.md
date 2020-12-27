@@ -17,6 +17,8 @@ The installer will take care of most of the installation process. Simply run the
 
 If you already have file associations set up for one or more of the file types supported by Half-Life Asset Manager then you can manually change the association in the [control panel](https://www.thewindowsclub.com/change-file-associations-windows).
 
+The installer will also install the Visual Studio re-distributable. If it has already been installed then no changes will be made.
+
 ## Uninstalling
 
 To uninstall Half-Life Asset Manager, simply run the program `maintenancetool.exe` located in the Half-Life Asset Manager install directory. Choose the option "Uninstall all components" to uninstall the program.
