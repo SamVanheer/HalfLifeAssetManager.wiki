@@ -42,6 +42,7 @@ Asset manager is based on model viewer and as such has the same functionality. H
 #### Project wide changes
 
 * Replaced wxWidgets GUI library with Qt
+* Compiled using the Visual Studio 2019 toolset
 * Multiple assets can now be loaded at the same time and are accessible through tabs
 * Generalized asset management to support file types other than Studiomodel version 10 (work in progress)
 * Undo/redo support
