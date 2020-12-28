@@ -60,6 +60,12 @@ Asset manager is based on model viewer and as such has the same functionality. H
 * Implemented drag 'n drop support for multiple files. A single drop action that contains multiple local file URLs will open each file in its own tab, provided the file format is supported.
 * Added File List dock panel. This panel lists the files in the active game configuration's game directory and allows opening of files in the viewer.
 * Pressing F11 while the fullscreen window is active toggles between fullscreen and maximized.
+* An option to disable audio playback has been added. If the loading of audio libraries causes problems that prevent you from opening the Options dialog, it is possible to manually disable loading by editing the settings file in `FOLDERID_RoamingAppData/Half-Life Asset Manager/Half-Life Asset Manager.ini` and adding this:
+    ```
+    [audio]
+    EnableAudioPlayback=false
+    ```
+    Where `FOLDERID_RoamingAppData` is the location of the `Roaming` directory, usually located at `Users/AccountName/AppData/Roaming`.
 
 #### Studiomodel
 
