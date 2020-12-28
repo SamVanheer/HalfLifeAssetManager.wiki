@@ -39,6 +39,15 @@ Game configurations allow asset manager to access game content located in both t
 
 Asset manager is based on model viewer and as such has the same functionality. However asset manager has a completely rebuilt user interface designed using Qt instead of wxWidgets, and incorporates many improvements and new features.
 
+### Changes in Alpha 002
+
+* Fix bone controller type being handled incorrectly
+* Ensure bone controller values are set when bone controller index is changed
+* Add checkbox to control whether filtered files are hidden or disabled in File List panel
+* Add Browse button to change current root in File List panel
+* Disable auto-sync with active game configuration in File List panel
+* Set initial File List filename column width to 250 to ensure filenames are easier to read
+
 ### Changes since Half-Life Model Viewer V2.9
 
 #### Project wide changes
