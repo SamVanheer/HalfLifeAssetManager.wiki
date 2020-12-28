@@ -46,6 +46,7 @@ Asset manager is based on model viewer and as such has the same functionality. H
 * Ensure ShowUVMap setting is always synchronized
 * Render scene at vertical refresh rate
 * Update info bar when scene has finished drawing. This ensures the FPS value is representative of the scene redraw rate, rather than the tick rate which affects how often the animation frame is updated
+* Only apply texture offset if mouse input started in 3D view
 
 ### Changes in Alpha 002
 
