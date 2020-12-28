@@ -75,6 +75,7 @@ Asset manager is based on model viewer and as such has the same functionality. H
 * The Arc Ball camera (previously called "Free View") now orbits around the target position instead of the world origin. This position is calculated based on the size of the model and centers the camera on it. As before, holding Shift while dragging with the left mouse button moves the camera in the YZ plane. This means dragging left and right moves the model left and right, dragging up and down moves the model up and down.
 * A new camera has been added: Free Look. This camera starts at the same position as the Arc Ball camera but moves freely in the world. Dragging with the left mouse button turns the camera, allowing you to move around and view the model from angles that the Arc Ball camera cannot reach. Holding Shift while dragging with the left mouse button moves the camera left, right, up and down.
 * The First Person camera works as before. The field of view setting can now be found in the Cameras panel.
+* Added a mouse sensitivity slider in the range 1 to 20 and defaulting to 5, which is the original movement speed.
 
 #### Options Dialog
 
