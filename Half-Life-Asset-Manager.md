@@ -47,6 +47,7 @@ Asset manager is based on model viewer and as such has the same functionality. H
 * Add Browse button to change current root in File List panel
 * Disable auto-sync with active game configuration in File List panel
 * Set initial File List filename column width to 250 to ensure filenames are easier to read
+* Fix crash when removing selected environment
 
 ### Changes since Half-Life Model Viewer V2.9
 
