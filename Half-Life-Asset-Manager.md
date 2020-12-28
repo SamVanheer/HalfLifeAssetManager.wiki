@@ -39,6 +39,10 @@ Game configurations allow asset manager to access game content located in both t
 
 Asset manager is based on model viewer and as such has the same functionality. However asset manager has a completely rebuilt user interface designed using Qt instead of wxWidgets, and incorporates many improvements and new features.
 
+### Changes in Alpha 003
+
+* Treat error codes 3010 and 5100 as expected when installing redistributable
+
 ### Changes in Alpha 002
 
 * Fix bone controller type being handled incorrectly
