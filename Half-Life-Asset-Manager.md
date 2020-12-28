@@ -45,6 +45,7 @@ Asset manager is based on model viewer and as such has the same functionality. H
 * Properly adjust model position in first person camera view
 * Ensure ShowUVMap setting is always synchronized
 * Render scene at vertical refresh rate
+* Update info bar when scene has finished drawing. This ensures the FPS value is representative of the scene redraw rate, rather than the tick rate which affects how often the animation frame is updated
 
 ### Changes in Alpha 002
 
