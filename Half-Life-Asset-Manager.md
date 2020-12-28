@@ -66,7 +66,7 @@ Asset manager is based on model viewer and as such has the same functionality. H
 * Fixed the coordinate system so that all positions and angles work on the correct axes. The coordinate system as used by model viewer from its first incarnation up until now rotated the world instead of applying a view matrix, which resulted in incorrect calculations elsewhere.
     * Fixed the studio model renderer inverting the view right vector when calculating chrome. This still worked because the coordinate system was broken.
 * Added the option to autodetect viewmodels. When enabled, any model whose filename starts with `v_` will default to the first person camera.
-* Added ground texture scrolling. The texture scrolls at the ground speed set by the animation, which is the length of the linear movement vector.
+* Added ground texture scrolling. The texture scrolls at the ground speed set by the animation, both in the X and Y axes depending on the values in the linear movement vector.
 * Moved lighting controls from CTRL + left mouse button drag to its own panel. 2 dials allow changing the X and Y axis angles to adjust the lighting vector.
 * Reworked the compiler and decompiler frontends to use a single dialog design and to add the command line options for vanilla studiomdl as convenience settings. The executable paths can be configured from this dialog as well, eliminating the need to go to the Options dialog first.
 
@@ -99,7 +99,7 @@ Asset manager is based on model viewer and as such has the same functionality. H
 
 ##### Model Display
 
-* Added ground texture size setting. This setting determines the tile size of the ground texture, in units. This allows the texture to repeat instead of stretching to cover the ground.
+* Added ground texture size setting. This setting determines the tile size of the ground texture, in units. This allows the texture to repeat instead of stretching to cover the ground. This option can be and is disabled by default, which causes the texture to cover the entire ground.
 
 ##### Sequences
 
