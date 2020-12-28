@@ -15,7 +15,7 @@ See the releases for a download link: https://github.com/Solokiller/HL_Tools/rel
 
 The installer will take care of most of the installation process. Simply run the installer, change the install location if desired, choose which file extensions to associate the program with, and the installer will do the rest.
 
-If you already have file associations set up for one or more of the file types supported by Half-Life Asset Manager then you can manually change the association in the [control panel](https://www.thewindowsclub.com/change-file-associations-windows).
+If you already have file associations set up for one or more of the file types supported by Half-Life Asset Manager then you will have to manually change the association in the [control panel](https://www.thewindowsclub.com/change-file-associations-windows).
 
 The installer will also install the Visual Studio re-distributable. If it has already been installed then no changes will be made.
 
