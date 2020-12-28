@@ -106,7 +106,7 @@ Asset manager is based on model viewer and as such has the same functionality. H
 
 ##### Model Display
 
-* Added ground texture size setting. This setting determines the tile size of the ground texture, in units. This allows the texture to repeat instead of stretching to cover the ground. This option can be and is disabled by default, which causes the texture to cover the entire ground.
+* Added ground texture size setting. This setting determines the tile size of the ground texture, in units. This allows the texture to repeat instead of stretching to cover the ground. This option can be disabled and is disabled by default, which causes the texture to cover the entire ground.
 
 ##### Sequences
 
