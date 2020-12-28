@@ -42,6 +42,7 @@ Asset manager is based on model viewer and as such has the same functionality. H
 ### Changes in Alpha 003
 
 * Treat error codes 3010 and 5100 as expected when installing redistributable
+* Properly adjust model position in first person camera view
 
 ### Changes in Alpha 002
 
