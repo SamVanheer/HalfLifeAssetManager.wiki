@@ -39,6 +39,16 @@ Game configurations allow asset manager to access game content located in both t
 
 Asset manager is based on model viewer and as such has the same functionality. However asset manager has a completely rebuilt user interface designed using Qt instead of wxWidgets, and incorporates many improvements and new features.
 
+### Changes in Alpha 004
+
+* Fix render mode not initializing to texture shaded on load
+* Add keyboard shortcuts for load, save as and exit
+* Fix crash when changing game environments or configurations
+* Add --portable command line parameter to use local settings file. The settings file will be created next to the executable
+* Disable default game combo box when empty
+* Clean file path before loading to ensure consistency when loading from different sources. This prevents the same file from being added multiple times to the recent files list
+* Added portable installation archive to the releases
+
 ### Changes in Alpha 003
 
 * Treat error codes 3010 and 5100 as expected when installing redistributable
