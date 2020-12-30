@@ -39,6 +39,11 @@ Game configurations allow asset manager to access game content located in both t
 
 Asset manager is based on model viewer and as such has the same functionality. However asset manager has a completely rebuilt user interface designed using Qt instead of wxWidgets, and incorporates many improvements and new features.
 
+### Changes in Alpha 005
+
+* Rework max fps to be tick rate instead. Setting does not affect frame rate, only the frequency at which objects update
+* Enable debug OpenGL context in debug builds only. This should result in much higher maximum framerates
+
 ### Changes in Alpha 004
 
 * Fix render mode not initializing to texture shaded on load
