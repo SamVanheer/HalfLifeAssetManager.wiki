@@ -48,7 +48,7 @@ Asset manager is based on model viewer and as such has the same functionality. H
 * Set texture view scale range to [0.1, 20] with single step of 0.1. This makes viewing very large textures (> 512 width and/or height) possible without exceeding the viewport size
 * Clean up main gitignore file
 * Add missing GLM files
-* Fix most issues preventing compilation on Linux:
+* Fix most issues preventing compilation on Linux (thanks to Shepard for providing these):
     * Add missing header includes, use correct header filename case
     * Add missing typename keywords
     * Make pure virtual destructors regular virtual
