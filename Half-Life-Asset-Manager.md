@@ -39,6 +39,24 @@ Game configurations allow asset manager to access game content located in both t
 
 Asset manager is based on model viewer and as such has the same functionality. However asset manager has a completely rebuilt user interface designed using Qt instead of wxWidgets, and incorporates many improvements and new features.
 
+### Changes in Alpha 006
+
+* Use qDebug instead of message box to log unhandled exception (message boxes not available at this point in time)
+* Validate studio model header length member to prevent corrupt models from loading and crashing the program
+* Increase maximum vertices limit to 65535 from 2048 to support models that use increased limits
+* Add model name edit box, mesh, vertex & normal count labels to body parts panel
+* Set texture view scale range to [0.1, 20] with single step of 0.1. This makes viewing very large textures (> 512 width and/or height) possible without exceeding the viewport size
+* Clean up main gitignore file
+* Add missing GLM files
+* Fix most issues preventing compilation on Linux:
+    * Add missing header includes, use correct header filename case
+    * Add missing typename keywords
+    * Make pure virtual destructors regular virtual
+    * Use strncasecmp instead of _strnicmp on non-Windows platforms
+    * Remove forced 32 bit compile flag for Linux, use correct exclude libs argument
+* Add eye position edit control
+* Implement custom style sheet support. See the [Qt documentation](https://doc.qt.io/qt-5/stylesheet.html) for information on how to use style sheets
+
 ### Changes in Alpha 005
 
 * Rework max fps to be tick rate instead. Setting does not affect frame rate, only the frequency at which objects update
