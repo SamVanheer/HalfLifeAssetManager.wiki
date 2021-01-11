@@ -39,6 +39,13 @@ Game configurations allow asset manager to access game content located in both t
 
 Asset manager is based on model viewer and as such has the same functionality. However asset manager has a completely rebuilt user interface designed using Qt instead of wxWidgets, and incorporates many improvements and new features.
 
+### Changes in Beta 001
+
+* Update UI when eye position change is undone or redone
+* Fix models always having eye position modified on load
+* Add tooltips to timeline buttons
+* Account for studiomodel texture file ending with lowercase T (for case sensitive filesystems) (Thanks Shepard)
+
 ### Changes in Alpha 006
 
 * Use qDebug instead of message box to log unhandled exception (message boxes not available at this point in time)
