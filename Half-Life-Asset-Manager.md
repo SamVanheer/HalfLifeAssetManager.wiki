@@ -39,6 +39,13 @@ Game configurations allow asset manager to access game content located in both t
 
 Asset manager is based on model viewer and as such has the same functionality. However asset manager has a completely rebuilt user interface designed using Qt instead of wxWidgets, and incorporates many improvements and new features.
 
+### Changes in Beta 002
+
+* Make shift+left mouse drag move the camera consistently regardless of angles
+* Make mouse 3 button (back button) enable SHIFT dragging behavior
+* Allow moving camera forward/backward using scroll wheel, with configurable speed setting in options dialog
+* Save off last path used by load & save dialog actions
+
 ### Changes in Beta 001
 
 * Update UI when eye position change is undone or redone
