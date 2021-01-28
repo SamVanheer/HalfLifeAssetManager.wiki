@@ -16,6 +16,12 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.10
+
+* Fix bodyparts submodel defaulting to first submodel when changing selected body part instead of using the current submodel for that part
+* Add check to prevent models with invalid length value from crashing the program
+* Use higher resolution program icon (128x128 instead of 32x32)
+
 ### V2.9 Beta 005
 
 * It is no longer an error to have no audio device (speakers, headphones, etc) available
