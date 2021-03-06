@@ -1,4 +1,4 @@
-### Changes in V1.0.1 Alpha
+### Changes in V1.1.0 Alpha 001
 
 * Fixed attachments panel not drawing correct attachment sometimes
 * Ensured entity is not null before checking sequence (thanks Malortie)
