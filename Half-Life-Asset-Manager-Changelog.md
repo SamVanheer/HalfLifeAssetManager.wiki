@@ -1,4 +1,8 @@
-### Changes since Half-Life Model Viewer V2.9
+### Changes in V1.0.1 Alpha
+
+* Fixed attachments panel not drawing correct attachment sometimes
+
+### Changes in V1.0.0
 
 #### Project wide changes
 
