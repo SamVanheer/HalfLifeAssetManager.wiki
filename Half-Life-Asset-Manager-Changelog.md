@@ -1,11 +1,11 @@
 ### Changes in V1.0.1 Alpha
 
 * Fixed attachments panel not drawing correct attachment sometimes
-* Ensured entity is not null before checking sequence
-* Mirrored ground scrolling direction when model is mirrored
-* Fixed parts of model drawing texture when render mode is not texture shaded and shadows are enabled
-* Fixed player hitbox having inconsistent blending
-* Fixed framerate slider rounding values incorrectly and making it impossible to reach minimum and maximum values
+* Ensured entity is not null before checking sequence (thanks Malortie)
+* Mirrored ground scrolling direction when model is mirrored (thanks Malortie)
+* Fixed parts of model drawing texture when render mode is not texture shaded and shadows are enabled (thanks Malortie)
+* Fixed player hitbox having inconsistent blending (thanks Malortie)
+* Fixed framerate slider rounding values incorrectly and making it impossible to reach minimum and maximum values (thanks Malortie)
 * Avoid unnecessary framerate updates during timeline setup
 
 ### Changes in V1.0.0
