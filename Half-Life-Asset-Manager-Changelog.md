@@ -1,7 +1,7 @@
 ### Changes in V1.1.0 Alpha 003
 
 * Implemented option to switch to Counter-Strike style sequence animation blending
-* Implemented Show Bounding Box (brownish box) and Show Clipping Box (yellowish box) checkboxes
+* Implemented Show Bounding Box (brownish box) and Show Clipping Box (orangeish box) checkboxes
 
 ### Changes in V1.1.0 Alpha 002
 
