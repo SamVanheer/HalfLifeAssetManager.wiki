@@ -7,6 +7,10 @@
 * Fixed player hitbox having inconsistent blending (thanks Malortie)
 * Fixed framerate slider rounding values incorrectly and making it impossible to reach minimum and maximum values (thanks Malortie)
 * Avoid unnecessary framerate updates during timeline setup
+* Renamed Camera view matrix to model matrix
+* Cached Camera view matrix instead of recalculating it every frame (thanks Malortie)
+* Cached Camera projection matrix instead of recalculating it every frame (thanks Malortie)
+* Ensured Camera matrices are initialized to identity matrices on creation
 
 ### Changes in V1.0.0
 
