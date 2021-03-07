@@ -11,6 +11,7 @@
 * Cached Camera view matrix instead of recalculating it every frame (thanks Malortie)
 * Cached Camera projection matrix instead of recalculating it every frame (thanks Malortie)
 * Ensured Camera matrices are initialized to identity matrices on creation
+* Fix mirrored models having broken chrome (Thanks Malortie)
 
 ### Changes in V1.0.0
 
