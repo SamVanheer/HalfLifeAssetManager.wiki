@@ -1,3 +1,7 @@
+### Changes in V1.1.0 Alpha 002
+
+* Fixed flat shade not working properly when shadows are drawn (thanks Malortie)
+
 ### Changes in V1.1.0 Alpha 001
 
 * Fixed attachments panel not drawing correct attachment sometimes
