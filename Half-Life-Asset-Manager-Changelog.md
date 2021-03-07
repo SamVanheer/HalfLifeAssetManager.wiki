@@ -1,3 +1,7 @@
+### Changes in V1.1.0 Alpha 003
+
+* Implemented option to switch to Counter-Strike style sequence animation blending
+
 ### Changes in V1.1.0 Alpha 002
 
 * Fixed flat shade not working properly when shadows are drawn (thanks Malortie)
