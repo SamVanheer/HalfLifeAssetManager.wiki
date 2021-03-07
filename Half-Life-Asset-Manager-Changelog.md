@@ -1,3 +1,7 @@
+### Changes in V1.1.0 Alpha 004
+
+* Implemented undo support for bbox & cbox
+
 ### Changes in V1.1.0 Alpha 003
 
 * Implemented option to switch to Counter-Strike style sequence animation blending
