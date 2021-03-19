@@ -1,3 +1,11 @@
+### Changes in V1.1.0 Alpha 005
+
+* Studio model data is now converted to a format that can be easily edited (note: data not part of the studiomodel format and data in the format not used by vanilla Half-Life is not saved and will be lost on save)
+* Sequence groups and textures are now automatically merged into the main model file on save
+* Fixed StudioModelEntity::SetMouth not checking if a mouth controller actually exists
+* Improved UI functionality for changing which bone and axis a bone controller is attached to. Changing the settings now automatically detaches any controllers attached to target bone and axis
+* Added controls to the Bones panel to view and change the bone controllers attached to a bone
+
 ### Changes in V1.1.0 Alpha 004
 
 * Implemented undo support for bbox & cbox
