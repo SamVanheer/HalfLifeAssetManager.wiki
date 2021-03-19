@@ -1,3 +1,7 @@
+### Changes in V1.1.0 Alpha 006
+
+* Fixed attachments and hitboxes panels causing invalid access if there are no attachments/hitboxes and a bone is renamed
+
 ### Changes in V1.1.0 Alpha 005
 
 * Studio model data is now converted to a format that can be easily edited (note: data not part of the studiomodel format and data in the format not used by vanilla Half-Life is not saved and will be lost on save)
