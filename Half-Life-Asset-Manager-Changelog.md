@@ -1,6 +1,7 @@
 ### Changes in V1.1.0 Alpha 006
 
 * Fixed attachments and hitboxes panels causing invalid access if there are no attachments/hitboxes and a bone is renamed
+* Added dialog shown when a non-existent file is opened (e.g. deleted asset listed in recent files list)
 
 ### Changes in V1.1.0 Alpha 005
 
