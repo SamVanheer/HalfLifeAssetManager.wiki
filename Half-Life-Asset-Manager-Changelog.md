@@ -4,6 +4,7 @@
 * Added dialog shown when a non-existent file is opened (e.g. deleted asset listed in recent files list)
 * Enabled backface culling when drawing floor quad used to limit mirrored model draw region (prevents drawing the mirrored model underneath the floor)
 * Saved & restored state of cull face when drawing mirrored floor to prevent model from drawing on top of player hitbox model
+* Imported textures can now have dimensions that differ from the original texture. ST coordinates will be rescaled to match the new size, but this may result in slight offsets in the coordinates in some cases
 
 ### Changes in V1.1.0 Alpha 005
 
