@@ -3,6 +3,7 @@
 * Fixed attachments and hitboxes panels causing invalid access if there are no attachments/hitboxes and a bone is renamed
 * Added dialog shown when a non-existent file is opened (e.g. deleted asset listed in recent files list)
 * Enabled backface culling when drawing floor quad used to limit mirrored model draw region (prevents drawing the mirrored model underneath the floor)
+* Saved & restored state of cull face when drawing mirrored floor to prevent model from drawing on top of player hitbox model
 
 ### Changes in V1.1.0 Alpha 005
 
