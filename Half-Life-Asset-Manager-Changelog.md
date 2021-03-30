@@ -8,6 +8,8 @@
 * Reworked Sequences panel UI to limit maximum width
 * Implemented support for addition and removal of sequence events
     * Events are now sorted when saved to ensure that the game's event code finds newly added events properly
+* Reworked Model Data panel UI to limit maximum width
+* Added Git information to the About dialog
 
 ### Changes in V1.1.0 Alpha 005
 
