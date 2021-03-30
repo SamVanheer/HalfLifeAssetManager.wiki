@@ -6,6 +6,8 @@
 * Saved & restored state of cull face when drawing mirrored floor to prevent model from drawing on top of player hitbox model
 * Imported textures can now have dimensions that differ from the original texture. ST coordinates will be rescaled to match the new size, but this may result in slight offsets in the coordinates in some cases (note: undo/redo requires a fair amount of memory to support this (4 bytes per vertex in every mesh that uses the texture), can easily get out of control)
 * Reworked Sequences panel UI to limit maximum width
+* Implemented support for addition and removal of sequence events
+    * Events are now sorted when saved to ensure that the game's event code finds newly added events properly
 
 ### Changes in V1.1.0 Alpha 005
 
