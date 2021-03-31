@@ -1,3 +1,7 @@
+### Changes in V1.1.0 Beta 002
+
+* Disabled blending after additive textured mesh has been drawn to fix axes lines from being drawn additively
+
 ### Changes in V1.1.0 Beta 001
 
 * Fixed attachments and hitboxes panels causing invalid access if there are no attachments/hitboxes and a bone is renamed
