@@ -1,6 +1,7 @@
 ### Changes in V1.1.0 Beta 002
 
 * Disabled blending after additive textured mesh has been drawn to fix axes lines from being drawn additively
+* Texture effects are now only applied when not drawing meshes as wireframe to ensure wireframe overlay is properly drawn
 
 ### Changes in V1.1.0 Beta 001
 
