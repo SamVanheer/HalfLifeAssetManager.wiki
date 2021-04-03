@@ -1,57 +1,48 @@
-### Changes in V1.1.0 Beta 002
+### Changes in V1.1.0
+
+#### Bug Fixes
 
 * Disabled blending after additive textured mesh has been drawn to fix axes lines from being drawn additively
 * Texture effects are now only applied when not drawing meshes as wireframe to ensure wireframe overlay is properly drawn
-
-### Changes in V1.1.0 Beta 001
-
 * Fixed attachments and hitboxes panels causing invalid access if there are no attachments/hitboxes and a bone is renamed
-* Added dialog shown when a non-existent file is opened (e.g. deleted asset listed in recent files list)
-* Enabled backface culling when drawing floor quad used to limit mirrored model draw region (prevents drawing the mirrored model underneath the floor)
-* Saved & restored state of cull face when drawing mirrored floor to prevent model from drawing on top of player hitbox model
-* Imported textures can now have dimensions that differ from the original texture. ST coordinates will be rescaled to match the new size, but this may result in slight offsets in the coordinates in some cases (note: undo/redo requires a fair amount of memory to support this (4 bytes per vertex in every mesh that uses the texture), can easily get out of control)
-* Reworked Sequences panel UI to limit maximum width
-* Implemented support for addition and removal of sequence events
-    * Events are now sorted when saved to ensure that the game's event code finds newly added events properly
-* Reworked Model Data panel UI to limit maximum width
-* Added Git information to the About dialog
-
-### Changes in V1.1.0 Alpha 005
-
-* Studio model data is now converted to a format that can be easily edited (note: data not part of the studiomodel format and data in the format not used by vanilla Half-Life is not saved and will be lost on save)
-* Sequence groups and textures are now automatically merged into the main model file on save
 * Fixed StudioModelEntity::SetMouth not checking if a mouth controller actually exists
-* Improved UI functionality for changing which bone and axis a bone controller is attached to. Changing the settings now automatically detaches any controllers attached to target bone and axis
-* Added controls to the Bones panel to view and change the bone controllers attached to a bone
-
-### Changes in V1.1.0 Alpha 004
-
-* Implemented undo support for bbox & cbox
-
-### Changes in V1.1.0 Alpha 003
-
-* Implemented option to switch to Counter-Strike style sequence animation blending
-* Implemented Show Bounding Box (brownish box) and Show Clipping Box (orangeish box) checkboxes
-* Implemented Bounding Box and Clipping Box modification support
-
-### Changes in V1.1.0 Alpha 002
-
 * Fixed flat shade not working properly when shadows are drawn (thanks Malortie)
-
-### Changes in V1.1.0 Alpha 001
-
 * Fixed attachments panel not drawing correct attachment sometimes
 * Ensured entity is not null before checking sequence (thanks Malortie)
 * Mirrored ground scrolling direction when model is mirrored (thanks Malortie)
+* Enabled backface culling when drawing floor quad used to limit mirrored model draw region (prevents drawing the mirrored model underneath the floor)
+* Fixed mirrored models having broken chrome (Thanks Malortie)
+* Saved & restored state of cull face when drawing mirrored floor to prevent model from drawing on top of player hitbox model
 * Fixed parts of model drawing texture when render mode is not texture shaded and shadows are enabled (thanks Malortie)
 * Fixed player hitbox having inconsistent blending (thanks Malortie)
 * Fixed framerate slider rounding values incorrectly and making it impossible to reach minimum and maximum values (thanks Malortie)
+
+#### UI Changes
+
+* Added dialog shown when a non-existent file is opened (e.g. deleted asset listed in recent files list)
+* Added Git information to the About dialog
+* Reworked Sequences and Model Data panels UI to limit maximum width
+* Added controls to the Bones panel to view and change the bone controllers attached to a bone
+    * Improved UI functionality for changing which bone and axis a bone controller is attached to. Changing the settings now automatically detaches any controllers attached to target bone and axis
+* Implemented Bounding Box and Clipping Box modification support
+    * Implemented Show Bounding Box (brownish box) and Show Clipping Box (orangeish box) checkboxes
+* Implemented option to switch to Counter-Strike style sequence animation blending
 * Avoid unnecessary framerate updates during timeline setup
+
+#### Studiomodel file format
+
+* Studio model data is now converted to a format that can be easily edited (note: data not part of the studiomodel format and data in the format not used by vanilla Half-Life is not saved and will be lost on save)
+* Sequence groups and textures are now automatically merged into the main model file on save
+* Imported textures can now have dimensions that differ from the original texture. ST coordinates will be rescaled to match the new size, but this may result in slight offsets in the coordinates in some cases (note: undo/redo requires a fair amount of memory to support this (4 bytes per vertex in every mesh that uses the texture), can easily get out of control)
+* Implemented support for addition and removal of sequence events
+    * Events are now sorted when saved to ensure that the game's event code finds newly added events properly
+
+#### Backend changes
+
 * Renamed Camera view matrix to model matrix
 * Cached Camera view matrix instead of recalculating it every frame (thanks Malortie)
 * Cached Camera projection matrix instead of recalculating it every frame (thanks Malortie)
 * Ensured Camera matrices are initialized to identity matrices on creation
-* Fixed mirrored models having broken chrome (Thanks Malortie)
 
 ### Changes in V1.0.0
 
