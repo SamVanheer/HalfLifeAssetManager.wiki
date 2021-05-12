@@ -2,6 +2,8 @@ Half-Life Asset Manager is a brand new tool based on [[Half-Life Model Viewer 2|
 
 The change in executable name also has the advantage that associations with `HLMV.exe` made by other versions of the program no longer affect this program.
 
+**Note**: this tool only supports Half-Life 1/GoldSource, not Half-Life 2/Source and Source 2!
+
 ## Minimum requirements
 
 * Operating system: Windows 7 or newer
