@@ -1,3 +1,9 @@
+### Changes in V1.2.0 Beta
+
+* Removed EnTT library & reworked usages [#156](https://github.com/Solokiller/HL_Tools/issues/156)
+* Updated Qt version from 5.14.2 to 5.15.2 Long Term Support
+* Clamp texture remap color indices to valid range to prevent crashes [#152](https://github.com/Solokiller/HL_Tools/issues/152)
+
 ### Changes in V1.1.0
 
 #### Bug Fixes
