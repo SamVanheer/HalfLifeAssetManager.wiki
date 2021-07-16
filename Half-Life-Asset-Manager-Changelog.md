@@ -6,6 +6,7 @@
 * Added CTRL+W shortcut to close the current tab along with Close action in the File menu [#149](https://github.com/Solokiller/HL_Tools/issues/149)
 * Added button to Model Data panel to flip normals [#147](https://github.com/Solokiller/HL_Tools/issues/147)
 * Fixed highlighted bones, attachments and hitboxes not aligning properly in first person view [#151](https://github.com/Solokiller/HL_Tools/issues/151)
+* Reworked camera operator management [#157](https://github.com/Solokiller/HL_Tools/issues/157)
 
 ### Changes in V1.1.0
 
