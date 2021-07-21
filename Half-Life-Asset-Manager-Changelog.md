@@ -8,7 +8,7 @@
 * Fixed highlighted bones, attachments and hitboxes not aligning properly in first person view [#151](https://github.com/Solokiller/HL_Tools/issues/151)
 * Reworked camera operator management [#157](https://github.com/Solokiller/HL_Tools/issues/157)
 * Hardened HLAM against empty model data (no sequences, textures, etc) which could cause crashes. The user interface now disables sections that have no data to show [#158](https://github.com/Solokiller/HL_Tools/issues/158)
-* Fixed faulty check in the Timeline that caused unnecessary frame spinner updates every tick [#159](https://github.com/Solokiller/HL_Tools/issues/159)
+* Fixed faulty check in the Timeline that caused unnecessary frame spinner updates every tick. This caused framerate drops of around 33% (180 to 120 during testing), could be more or less depending on the computer [#159](https://github.com/Solokiller/HL_Tools/issues/159)
 * Re-implemented F5 to refresh feature from HLMV 2, now also restores user interface state when possible (resets to appropriate defaults when possible) [#68](https://github.com/Solokiller/HL_Tools/issues/68)
 * Finished re-implementation of HLMV 2.0 features in HLAM [#92](https://github.com/Solokiller/HL_Tools/issues/92)
 * Reworked CS style blending to work when set from anywhere in the program [#160](https://github.com/Solokiller/HL_Tools/issues/160)
