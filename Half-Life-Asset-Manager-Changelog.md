@@ -1,19 +1,26 @@
 ### Changes in V1.2.0 Beta
 
-* Removed EnTT library & reworked usages [#156](https://github.com/Solokiller/HL_Tools/issues/156)
-* Updated Qt version from 5.14.2 to 5.15.2 Long Term Support
-* Clamp texture remap color indices to valid range to prevent crashes [#152](https://github.com/Solokiller/HL_Tools/issues/152)
-* Added CTRL+W shortcut to close the current tab along with Close action in the File menu [#149](https://github.com/Solokiller/HL_Tools/issues/149)
-* Added button to Model Data panel to flip normals [#147](https://github.com/Solokiller/HL_Tools/issues/147)
+#### Bug Fixes
+
+* Clamped texture remap color indices to valid range to prevent crashes [#152](https://github.com/Solokiller/HL_Tools/issues/152)
 * Fixed highlighted bones, attachments and hitboxes not aligning properly in first person view [#151](https://github.com/Solokiller/HL_Tools/issues/151)
-* Reworked camera operator management [#157](https://github.com/Solokiller/HL_Tools/issues/157)
 * Hardened HLAM against empty model data (no sequences, textures, etc) which could cause crashes. The user interface now disables sections that have no data to show [#158](https://github.com/Solokiller/HL_Tools/issues/158)
 * Fixed faulty check in the Timeline that caused unnecessary frame spinner updates every tick. This caused framerate drops of around 33% (180 to 120 during testing), could be more or less depending on the computer [#159](https://github.com/Solokiller/HL_Tools/issues/159)
-* Re-implemented F5 to refresh feature from HLMV 2, now also restores user interface state when possible (resets to appropriate defaults when possible) [#68](https://github.com/Solokiller/HL_Tools/issues/68)
-* Finished re-implementation of HLMV 2.0 features in HLAM [#92](https://github.com/Solokiller/HL_Tools/issues/92)
-* Reworked CS style blending to work when set from anywhere in the program [#160](https://github.com/Solokiller/HL_Tools/issues/160)
 * Fixed animations stuttering at high tick rates [#161](https://github.com/Solokiller/HL_Tools/issues/161)
 
+#### UI Changes
+
+* Added CTRL+W shortcut to close the current tab along with Close action in the File menu [#149](https://github.com/Solokiller/HL_Tools/issues/149)
+* Added button to Model Data panel to flip normals [#147](https://github.com/Solokiller/HL_Tools/issues/147)
+* Re-implemented F5 to refresh feature from HLMV 2 along with Refresh action in the Tools menu, now also restores user interface state when possible (resets to appropriate defaults when possible) [#68](https://github.com/Solokiller/HL_Tools/issues/68)
+* Finished re-implementation of HLMV 2.9 features in HLAM [#92](https://github.com/Solokiller/HL_Tools/issues/92)
+
+#### Project Changes
+
+* Removed EnTT library & reworked usages [#156](https://github.com/Solokiller/HL_Tools/issues/156)
+* Updated Qt version from 5.14.2 to 5.15.2 Long Term Support
+* Reworked camera operator management [#157](https://github.com/Solokiller/HL_Tools/issues/157)
+* Reworked CS style blending to work when set from anywhere in the program [#160](https://github.com/Solokiller/HL_Tools/issues/160)
 
 ### Changes in V1.1.0
 
