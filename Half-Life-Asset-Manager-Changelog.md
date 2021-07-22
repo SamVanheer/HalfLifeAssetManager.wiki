@@ -7,6 +7,8 @@
 * Hardened HLAM against empty model data (no sequences, textures, etc) which could cause crashes. The user interface now disables sections that have no data to show [#158](https://github.com/Solokiller/HL_Tools/issues/158)
 * Fixed faulty check in the Timeline that caused unnecessary frame spinner updates every tick. This caused framerate drops of around 33% (180 to 120 during testing), could be more or less depending on the computer [#159](https://github.com/Solokiller/HL_Tools/issues/159)
 * Fixed animations stuttering at high tick rates [#161](https://github.com/Solokiller/HL_Tools/issues/161)
+* Reworked asset loading so the main asset file is opened only once [#162](https://github.com/Solokiller/HL_Tools/issues/162)
+* Ensured asset files are only opened if they aren't opened in any other programs [#163](https://github.com/Solokiller/HL_Tools/issues/163)
 
 #### UI Changes
 
