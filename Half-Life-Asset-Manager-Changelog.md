@@ -1,4 +1,4 @@
-### Changes in V1.2.0 Beta 001
+### Changes in V1.2.0 Beta 002
 
 #### Bug Fixes
 
