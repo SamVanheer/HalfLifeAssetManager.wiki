@@ -1,7 +1,8 @@
 ### Changes in V1.3.0 Beta
 
 * Streamlined UI widgets using SetFixedSize constraint [#165](https://github.com/Solokiller/HL_Tools/issues/165)
-* Used consistent label format [#166](https://github.com/Solokiller/HL_Tools/issues/166)
+* Used consistent label format in UI [#166](https://github.com/Solokiller/HL_Tools/issues/166)
+* Used consistent spacing in UI [#167](https://github.com/Solokiller/HL_Tools/issues/167)
 
 ### Changes in V1.2.0
 
