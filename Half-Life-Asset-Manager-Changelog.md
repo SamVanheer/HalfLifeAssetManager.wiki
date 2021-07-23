@@ -1,3 +1,7 @@
+### Changes in V1.3.0
+
+* Streamlined UI widgets using SetFixedSize constraint [#165](https://github.com/Solokiller/HL_Tools/issues/165)
+
 ### Changes in V1.2.0
 
 #### Bug Fixes
