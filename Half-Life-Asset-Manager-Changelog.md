@@ -9,6 +9,10 @@
 * Defined StudioModel edit widget in UI files & separate central widget code [#172](https://github.com/Solokiller/HL_Tools/issues/172)
 * Fixed Show Normals drawing normals behind the model if certain other Show checkboxes are enabled [#173](https://github.com/Solokiller/HL_Tools/issues/173)
 * Moved model flags back to its own panel and made it hidden by default since it's rarely used [#170](https://github.com/Solokiller/HL_Tools/issues/170)
+* Model Data panel changes: [#169](https://github.com/Solokiller/HL_Tools/issues/169)
+    * Flip Normals is now an `Asset` menu action.
+    * The Origin and Scale edit widgets are now part of a new panel called Transformation. Hidden by default, can be opened either through the Asset->Panels menu, by right clicking in a dock area or by using the keyboard shortcut `CTRL+M`. This panel lets you move the model's contents and scale the meshes or the bones, or both at once. The behavior of this panel differs a bit from the Model Data version in that it doesn't try to retain information about previous transformation operations. The `Move` mode always treats the input as the amount to move the model, rather than the absolute offset to move the model to. A checkbox has been added that auto-resets the values entered on application, and the values are also reset when the panel is closed.
+    * The remaining Model Data edit widgets have been placed side by side for easier use. When docked in the left or right dock areas, or floated, the panel will lay itself out vertically to minimize its width.
 
 ### Changes in V1.2.0
 
