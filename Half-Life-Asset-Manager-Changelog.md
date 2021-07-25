@@ -7,6 +7,7 @@
     * The Textures panel now draws textures on a separate Texture view that can be toggled using a separate tab bar next to the FPS and drawn polygons counters. By default opening the Textures panel while it is in tabbed dock mode will also switch to the Texture view, but this can be disabled in the Options dialog
 * Made InfoBar and Timeline default constructible [#171](https://github.com/Solokiller/HL_Tools/issues/171)
 * Defined StudioModel edit widget in UI files & separate central widget code [#172](https://github.com/Solokiller/HL_Tools/issues/172)
+* Fixed Show Normals drawing normals behind the model if certain other Show checkboxes are enabled [#173](https://github.com/Solokiller/HL_Tools/issues/173)
 
 ### Changes in V1.2.0
 
