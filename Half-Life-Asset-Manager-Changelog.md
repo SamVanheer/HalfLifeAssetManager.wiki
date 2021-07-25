@@ -8,7 +8,7 @@
 * Made InfoBar and Timeline default constructible [#171](https://github.com/Solokiller/HL_Tools/issues/171)
 * Defined StudioModel edit widget in UI files & separate central widget code [#172](https://github.com/Solokiller/HL_Tools/issues/172)
 * Fixed Show Normals drawing normals behind the model if certain other Show checkboxes are enabled [#173](https://github.com/Solokiller/HL_Tools/issues/173)
-* Moved model flags back to its own panel [#170](https://github.com/Solokiller/HL_Tools/issues/170)
+* Moved model flags back to its own panel and made it hidden by default since it's rarely used [#170](https://github.com/Solokiller/HL_Tools/issues/170)
 
 ### Changes in V1.2.0
 
