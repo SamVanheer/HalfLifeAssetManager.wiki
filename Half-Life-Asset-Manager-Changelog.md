@@ -11,10 +11,12 @@
 * Moved model flags back to its own panel and made it hidden by default since it's rarely used [#170](https://github.com/Solokiller/HL_Tools/issues/170)
 * Model Data panel changes: [#169](https://github.com/Solokiller/HL_Tools/issues/169)
     * Flip Normals is now an `Asset` menu action.
-    * The Origin and Scale edit widgets are now part of a new panel called Transformation. Hidden by default, can be opened either through the `Asset->Panels` menu, by right clicking in a dock area or by using the keyboard shortcut `CTRL+M`. This panel lets you move the model's contents and scale the meshes or the bones, or both at once. The behavior of this panel differs a bit from the Model Data version in that it doesn't try to retain information about previous transformation operations. The `Move` mode always treats the input as the amount to move the model, rather than the absolute offset to move the model to. A checkbox has been added that auto-resets the values entered on application, and the values are also reset when the panel is closed.
+    * The Origin and Scale edit widgets are now part of a new panel called `Transformation`. Hidden by default, can be opened either through the `Asset->Panels` menu, by right clicking in a dock area or by using the keyboard shortcut `CTRL+M`. This panel lets you move the model's contents and scale the meshes or the bones, or both at once. The behavior of this panel differs a bit from the Model Data version in that it doesn't try to retain information about previous transformation operations. The `Move` mode always treats the input as the amount to move the model, rather than the absolute offset to move the model to. A checkbox has been added that auto-resets the values entered on application, and the values are also reset when the panel is closed.
     * The remaining Model Data edit widgets have been placed side by side for easier use. When docked in the left or right dock areas, or floated, the panel will lay itself out vertically to minimize its width.
 * Added unanimated pose as `reference_mesh` sequence [#175](https://github.com/Solokiller/HL_Tools/issues/175)
 * Added label to show number of root bones in model [#177](https://github.com/Solokiller/HL_Tools/issues/177)
+* Added option to rotate whole model [#155](https://github.com/Solokiller/HL_Tools/issues/155)
+    * This is part of the new `Transformation` panel. It will rotate root bones and change their rotation values. This may not work perfectly depending on the model, if you encounter problems it's best to modify the model in a modeling program instead.
 
 ### Changes in V1.2.0
 
