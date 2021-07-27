@@ -23,6 +23,8 @@
 * Moved existing model object position manipulation widgets to new Scene panel [#179](https://github.com/Solokiller/HL_Tools/issues/179)
 * Moved existing ground & background widgets (Show, Load/Unload, etc) to Scene panel [#180](https://github.com/Solokiller/HL_Tools/issues/180)
 * Automatically toggle Show Ground/Background checkboxes when an image is loaded [#181](https://github.com/Solokiller/HL_Tools/issues/181)
+* Added ground origin edit widget to allow changing the ground position in the world [#108](https://github.com/Solokiller/HL_Tools/issues/108)
+    * Note: mirror on ground does not work properly if the ground has been moved up or down. This is slated for a fix in HLAM 2.0.0, see[#182](https://github.com/Solokiller/HL_Tools/issues/182)
 
 ### Changes in V1.2.0
 
