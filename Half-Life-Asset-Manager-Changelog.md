@@ -22,6 +22,7 @@
 * Fixed FPS counter not updating when Scene view is inactive [#174](https://github.com/Solokiller/HL_Tools/issues/174)
 * Moved existing model object position manipulation widgets to new Scene panel [#179](https://github.com/Solokiller/HL_Tools/issues/179)
 * Moved existing ground & background widgets (Show, Load/Unload, etc) to Scene panel [#180](https://github.com/Solokiller/HL_Tools/issues/180)
+* Automatically toggle Show Ground/Background checkboxes when an image is loaded [#181](https://github.com/Solokiller/HL_Tools/issues/181)
 
 ### Changes in V1.2.0
 
