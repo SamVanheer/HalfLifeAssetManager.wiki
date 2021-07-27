@@ -1,4 +1,4 @@
-### Changes in V1.3.0 Alpha 001
+### Changes in V1.3.0 Alpha 002
 
 * Streamlined UI widgets using SetFixedSize constraint [#165](https://github.com/Solokiller/HL_Tools/issues/165)
 * Used consistent label format (removal of colons) in UI [#166](https://github.com/Solokiller/HL_Tools/issues/166)
