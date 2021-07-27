@@ -20,6 +20,7 @@
 * The program will now remember which screen it was last opened on and will open on that screen [#125](https://github.com/Solokiller/HL_Tools/issues/125)
 * Added option to pause sequence playback when clicking on timeline [#124](https://github.com/Solokiller/HL_Tools/issues/124)
 * Fixed FPS counter not updating when Scene view is inactive [#174](https://github.com/Solokiller/HL_Tools/issues/174)
+* Moved existing model object position manipulation widgets to new Scene panel [#179](https://github.com/Solokiller/HL_Tools/issues/179)
 
 ### Changes in V1.2.0
 
