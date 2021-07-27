@@ -1,4 +1,4 @@
-### Changes in V1.3.0 Beta
+### Changes in V1.3.0 Alpha 001
 
 * Streamlined UI widgets using SetFixedSize constraint [#165](https://github.com/Solokiller/HL_Tools/issues/165)
 * Used consistent label format (removal of colons) in UI [#166](https://github.com/Solokiller/HL_Tools/issues/166)
@@ -17,6 +17,7 @@
 * Added label to show number of root bones in model [#177](https://github.com/Solokiller/HL_Tools/issues/177)
 * Added option to rotate whole model [#155](https://github.com/Solokiller/HL_Tools/issues/155)
     * This is part of the new `Transformation` panel. It will rotate root bones and change their rotation values. This may not work perfectly depending on the model, if you encounter problems it's best to modify the model in a modeling program instead.
+* The program will now remember which screen it was last opened on and will open on that screen [#125](https://github.com/Solokiller/HL_Tools/issues/125)
 
 ### Changes in V1.2.0
 
