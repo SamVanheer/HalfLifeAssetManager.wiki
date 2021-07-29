@@ -10,6 +10,7 @@
 * Used consistent label format (removal of colons) in UI [#166](https://github.com/Solokiller/HL_Tools/issues/166)
 * Used consistent spacing in UI [#167](https://github.com/Solokiller/HL_Tools/issues/167)
 * Redesigned studio model UI to use dock widgets [#168](https://github.com/Solokiller/HL_Tools/issues/168)
+    * It is possible that some dock panel layout combinations can lead to incorrect window and dock area sizes, this is due to the size of the panels. To fix this resize the window (minimizing and maximizing) or move the panels.
     * The Textures panel now draws textures on a separate Texture view that can be toggled using a separate tab bar next to the FPS and drawn polygons counters. By default opening the Textures panel while it is in tabbed dock mode will also switch to the Texture view, but this can be disabled in the Options dialog
 * Added 4 pixels of margin on the left and right of dock panels to improve readability of text on the edges of panels
 * Streamlined UI widgets using SetFixedSize constraint (this reduces widget size when used as dock panels) [#165](https://github.com/Solokiller/HL_Tools/issues/165)
