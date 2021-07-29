@@ -26,6 +26,7 @@
 * Added ground origin edit widget to allow changing the ground position in the world [#108](https://github.com/Solokiller/HL_Tools/issues/108)
     * Note: mirror on ground does not work properly if the ground has been moved up or down. This is slated for a fix in HLAM 2.0.0, see [#182](https://github.com/Solokiller/HL_Tools/issues/182)
 * Allow moving model object in the world (note: this is the object that the model is attached to, this does not change model data) [#184](https://github.com/Solokiller/HL_Tools/issues/184)
+* PS2 `.dol` Studiomodel files are now loaded using a separate extension in the file extension list, and are now renamed on load to `.mdl`. The UI no longer incorrectly claims to be able to save models as `.dol`. Using `CTRL+S` to save will no longer overwrite the `.dol` file with a regular `.mdl` file as a result [#183](https://github.com/Solokiller/HL_Tools/issues/183)
 
 ### Changes in V1.2.0
 
