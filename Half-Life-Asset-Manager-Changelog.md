@@ -5,6 +5,7 @@
 * Used consistent spacing in UI [#167](https://github.com/Solokiller/HL_Tools/issues/167)
 * Redesigned studio model UI to use dock widgets [#168](https://github.com/Solokiller/HL_Tools/issues/168)
     * The Textures panel now draws textures on a separate Texture view that can be toggled using a separate tab bar next to the FPS and drawn polygons counters. By default opening the Textures panel while it is in tabbed dock mode will also switch to the Texture view, but this can be disabled in the Options dialog
+* Added 4 pixels of margin on the left and right of dock panels to improve readability of text on the edges of panels
 * Made InfoBar and Timeline default constructible [#171](https://github.com/Solokiller/HL_Tools/issues/171)
 * Defined StudioModel edit widget in UI files & separate central widget code [#172](https://github.com/Solokiller/HL_Tools/issues/172)
 * Fixed Show Normals drawing normals behind the model if certain other Show checkboxes are enabled [#173](https://github.com/Solokiller/HL_Tools/issues/173)
