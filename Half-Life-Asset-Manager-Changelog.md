@@ -1,33 +1,42 @@
 ### Changes in V1.3.0 Alpha 002
 
-* Streamlined UI widgets using SetFixedSize constraint [#165](https://github.com/Solokiller/HL_Tools/issues/165)
+#### Bug Fixes
+
+* Fixed Show Normals drawing normals behind the model if certain other Show checkboxes are enabled [#173](https://github.com/Solokiller/HL_Tools/issues/173)
+* Fixed FPS counter not updating when Scene view is inactive [#174](https://github.com/Solokiller/HL_Tools/issues/174)
+
+#### UI Changes
+
 * Used consistent label format (removal of colons) in UI [#166](https://github.com/Solokiller/HL_Tools/issues/166)
 * Used consistent spacing in UI [#167](https://github.com/Solokiller/HL_Tools/issues/167)
 * Redesigned studio model UI to use dock widgets [#168](https://github.com/Solokiller/HL_Tools/issues/168)
     * The Textures panel now draws textures on a separate Texture view that can be toggled using a separate tab bar next to the FPS and drawn polygons counters. By default opening the Textures panel while it is in tabbed dock mode will also switch to the Texture view, but this can be disabled in the Options dialog
 * Added 4 pixels of margin on the left and right of dock panels to improve readability of text on the edges of panels
-* Made InfoBar and Timeline default constructible [#171](https://github.com/Solokiller/HL_Tools/issues/171)
-* Defined StudioModel edit widget in UI files & separate central widget code [#172](https://github.com/Solokiller/HL_Tools/issues/172)
-* Fixed Show Normals drawing normals behind the model if certain other Show checkboxes are enabled [#173](https://github.com/Solokiller/HL_Tools/issues/173)
-* Moved model flags back to its own panel and made it hidden by default since it's rarely used [#170](https://github.com/Solokiller/HL_Tools/issues/170)
+* Streamlined UI widgets using SetFixedSize constraint (this reduces widget size when used as dock panels) [#165](https://github.com/Solokiller/HL_Tools/issues/165)
+* Moved Model Flags back to its own panel and made it hidden by default since it's rarely used [#170](https://github.com/Solokiller/HL_Tools/issues/170)
 * Model Data panel changes: [#169](https://github.com/Solokiller/HL_Tools/issues/169)
     * Flip Normals is now an `Asset` menu action.
     * The Origin and Scale edit widgets are now part of a new panel called `Transformation`. Hidden by default, can be opened either through the `Asset->Panels` menu, by right clicking in a dock area or by using the keyboard shortcut `CTRL+M`. This panel lets you move the model's contents and scale the meshes or the bones, or both at once. The behavior of this panel differs a bit from the Model Data version in that it doesn't try to retain information about previous transformation operations. The `Move` mode always treats the input as the amount to move the model, rather than the absolute offset to move the model to. A checkbox has been added that auto-resets the values entered on application, and the values are also reset when the panel is closed.
     * The remaining Model Data edit widgets have been placed side by side for easier use. When docked in the left or right dock areas, or floated, the panel will lay itself out vertically to minimize its width.
-* Added unanimated pose as `reference_mesh` sequence [#175](https://github.com/Solokiller/HL_Tools/issues/175)
-* Added label to show number of root bones in model [#177](https://github.com/Solokiller/HL_Tools/issues/177)
-* Added option to rotate whole model [#155](https://github.com/Solokiller/HL_Tools/issues/155)
+* Added unanimated pose (the skeleton as defined in a modeling program) as `reference_mesh` sequence [#175](https://github.com/Solokiller/HL_Tools/issues/175)
+* Added a label to show the number of root bones in the model to the Sequences panel [#177](https://github.com/Solokiller/HL_Tools/issues/177)
+* Added the option to rotate the entire model [#155](https://github.com/Solokiller/HL_Tools/issues/155)
     * This is part of the new `Transformation` panel. It will rotate root bones and change their rotation values. This may not work perfectly depending on the model, if you encounter problems it's best to modify the model in a modeling program instead.
 * The program will now remember which screen it was last opened on and will open on that screen [#125](https://github.com/Solokiller/HL_Tools/issues/125)
-* Added option to pause sequence playback when clicking on timeline [#124](https://github.com/Solokiller/HL_Tools/issues/124)
-* Fixed FPS counter not updating when Scene view is inactive [#174](https://github.com/Solokiller/HL_Tools/issues/174)
-* Moved existing model object position manipulation widgets to new Scene panel [#179](https://github.com/Solokiller/HL_Tools/issues/179)
-* Moved existing ground & background widgets (Show, Load/Unload, etc) to Scene panel [#180](https://github.com/Solokiller/HL_Tools/issues/180)
-* Automatically toggle Show Ground/Background checkboxes when an image is loaded [#181](https://github.com/Solokiller/HL_Tools/issues/181)
+* Added the option to pause sequence playback when clicking on timeline [#124](https://github.com/Solokiller/HL_Tools/issues/124)
+* Moved existing model object position manipulation widgets to the new Scene panel [#179](https://github.com/Solokiller/HL_Tools/issues/179)
+* Moved existing ground & background widgets (Show, Load/Unload, etc) to the Scene panel [#180](https://github.com/Solokiller/HL_Tools/issues/180)
+* The ground and background are now automatically shown when selecting a texture [#181](https://github.com/Solokiller/HL_Tools/issues/181)
 * Added ground origin edit widget to allow changing the ground position in the world [#108](https://github.com/Solokiller/HL_Tools/issues/108)
     * Note: mirror on ground does not work properly if the ground has been moved up or down. This is slated for a fix in HLAM 2.0.0, see [#182](https://github.com/Solokiller/HL_Tools/issues/182)
-* Allow moving model object in the world (note: this is the object that the model is attached to, this does not change model data) [#184](https://github.com/Solokiller/HL_Tools/issues/184)
+* The object that the model is attached to can now be moved around in the 3D scene (this does not change model data) [#184](https://github.com/Solokiller/HL_Tools/issues/184)
 * PS2 `.dol` Studiomodel files are now loaded using a separate extension in the file extension list, and are now renamed on load to `.mdl`. The UI no longer incorrectly claims to be able to save models as `.dol`. Using `CTRL+S` to save will no longer overwrite the `.dol` file with a regular `.mdl` file as a result [#183](https://github.com/Solokiller/HL_Tools/issues/183)
+
+#### Project Changes
+
+* Made InfoBar and Timeline default constructible [#171](https://github.com/Solokiller/HL_Tools/issues/171)
+* Defined StudioModel edit widget in UI files & separate central widget code [#172](https://github.com/Solokiller/HL_Tools/issues/172)
+* Miscellaneous refactoring and cleanup
 
 ### Changes in V1.2.0
 
