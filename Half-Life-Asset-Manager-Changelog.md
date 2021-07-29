@@ -25,6 +25,7 @@
 * Automatically toggle Show Ground/Background checkboxes when an image is loaded [#181](https://github.com/Solokiller/HL_Tools/issues/181)
 * Added ground origin edit widget to allow changing the ground position in the world [#108](https://github.com/Solokiller/HL_Tools/issues/108)
     * Note: mirror on ground does not work properly if the ground has been moved up or down. This is slated for a fix in HLAM 2.0.0, see [#182](https://github.com/Solokiller/HL_Tools/issues/182)
+* Allow moving model object in the world (note: this is the object that the model is attached to, this does not change model data) [#184](https://github.com/Solokiller/HL_Tools/issues/184)
 
 ### Changes in V1.2.0
 
