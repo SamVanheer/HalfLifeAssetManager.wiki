@@ -1,4 +1,4 @@
-### Changes in V1.3.0 Alpha 002
+### Changes in V1.3.0 Beta 001
 
 #### Bug Fixes
 
