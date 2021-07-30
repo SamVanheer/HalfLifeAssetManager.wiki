@@ -1,6 +1,10 @@
 ### Changes in V1.3.0 Beta 002
 
+* Made OpenGL version check non-fatal, made it into a one off warning instead [#189](https://github.com/Solokiller/HL_Tools/issues/189)
+
 Note: this beta has not yet been released.
+
+### Changes in V1.3.0 Beta 001
 
 #### Bug Fixes
 
@@ -39,7 +43,6 @@ Note: this beta has not yet been released.
 
 * Made InfoBar and Timeline default constructible [#171](https://github.com/Solokiller/HL_Tools/issues/171)
 * Defined StudioModel edit widget in UI files & separate central widget code [#172](https://github.com/Solokiller/HL_Tools/issues/172)
-* Made OpenGL version check non-fatal, made it into a one off warning instead [#189](https://github.com/Solokiller/HL_Tools/issues/189)
 * Miscellaneous refactoring and cleanup
 
 ### Changes in V1.2.0
