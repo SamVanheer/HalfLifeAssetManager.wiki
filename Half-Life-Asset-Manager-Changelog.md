@@ -5,6 +5,9 @@ Note: this beta has not yet been released.
 * Made OpenGL version check non-fatal, made it into a one off warning instead [#189](https://github.com/Solokiller/HL_Tools/issues/189)
     * It may be possible to run HLAM 1.x with OpenGL 1 only, but this requires testing
 * Added actions to place camera on positive or negative X/Y/Z axis [#191](https://github.com/Solokiller/HL_Tools/issues/191)
+* Added more checkboxes to Scale mode [#186](https://github.com/Solokiller/HL_Tools/issues/186)
+    * Separated Scale Meshes into Scale Meshes, Scale Hitboxes and Scale Sequence BBoxes
+    * Added Scale Eye Position and Scale Attachments
 
 ### Changes in V1.3.0 Beta 001
 
