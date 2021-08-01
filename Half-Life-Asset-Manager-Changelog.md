@@ -1,7 +1,5 @@
 ### Changes in V1.3.0 Beta 002
 
-Note: this beta has not yet been released.
-
 #### UI Changes
 
 * Made OpenGL version check non-fatal, made it into a one off warning instead [#189](https://github.com/Solokiller/HL_Tools/issues/189)
