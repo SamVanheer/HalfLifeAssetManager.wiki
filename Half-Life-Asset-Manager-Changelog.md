@@ -1,8 +1,11 @@
 ### Changes in V1.3.0 Beta 003
 
+Note: this beta has not yet been released.
+
 #### Bug Fixes
 
 * Fixed Body Parts panel not showing body, submodel, skin if there are no controllers in model [#197](https://github.com/Solokiller/HL_Tools/issues/197)
+* Reworked matrix calculations to be consistent [#194](https://github.com/Solokiller/HL_Tools/issues/194)
 
 ### Changes in V1.3.0 Beta 002
 
