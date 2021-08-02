@@ -1,3 +1,9 @@
+### Changes in V1.3.0 Beta 003
+
+#### Bug Fixes
+
+* Fixed Body Parts panel not showing body, submodel, skin if there are no controllers in model [#197](https://github.com/Solokiller/HL_Tools/issues/197)
+
 ### Changes in V1.3.0 Beta 002
 
 #### UI Changes
