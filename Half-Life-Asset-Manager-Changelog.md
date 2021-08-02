@@ -6,6 +6,7 @@ Note: this beta has not yet been released.
 
 * Fixed Body Parts panel not showing body, submodel, skin if there are no controllers in model [#197](https://github.com/Solokiller/HL_Tools/issues/197)
 * Reworked matrix calculations to be consistent [#194](https://github.com/Solokiller/HL_Tools/issues/194)
+* Fixed mirror on axis not always mirroring on the correct axis [#199](https://github.com/Solokiller/HL_Tools/issues/199)
 
 ### Changes in V1.3.0 Beta 002
 
