@@ -1,13 +1,15 @@
 ### Changes in V1.3.0 Beta 003
 
-Note: this beta has not yet been released.
-
 #### Bug Fixes
 
 * Fixed Body Parts panel not showing body, submodel, skin if there are no controllers in model [#197](https://github.com/Solokiller/HL_Tools/issues/197)
 * Reworked matrix calculations to be consistent [#194](https://github.com/Solokiller/HL_Tools/issues/194)
 * Fixed mirror on axis not always mirroring on the correct axis [#199](https://github.com/Solokiller/HL_Tools/issues/199)
 * Fixed cancelling program close with unsaved asset causing crash [#198](https://github.com/Solokiller/HL_Tools/issues/198)
+
+#### UI Changes
+
+* Change OpenGL version to 1.0 [#189](https://github.com/Solokiller/HL_Tools/issues/189)
 
 ### Changes in V1.3.0 Beta 002
 
