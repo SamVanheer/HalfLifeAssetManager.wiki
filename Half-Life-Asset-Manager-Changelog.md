@@ -8,7 +8,7 @@
 
 #### UI Changes
 
-* Change OpenGL version to 1.0 [#189](https://github.com/Solokiller/HL_Tools/issues/189)
+* Changed OpenGL version to 1.0 [#189](https://github.com/Solokiller/HL_Tools/issues/189)
 
 #### Project Changes
 
