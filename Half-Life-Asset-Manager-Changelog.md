@@ -1,3 +1,9 @@
+### Changes in V1.3.0 Beta 004
+
+#### Bug Fixes
+
+* Removed unnecessary OpenGL context used for offscreen operations (global share context will do fine) [#189](https://github.com/Solokiller/HL_Tools/issues/189)
+
 ### Changes in V1.3.0 Beta 003
 
 #### Bug Fixes
