@@ -2,6 +2,8 @@ Half-Life Asset Manager can output log information to a file. To enable this, ad
 
 Create a desktop shortcut to add this when launching the program directly.
 
+Log output will be written to `Half-Life Asset Manager/bin/HLAM-Log.txt`. The file is cleared on startup.
+
 ### Configuring logging categories
 
 Qt uses logging categories to filter log output. To control which categories are enabled, create a file called `qtlogging.ini` in `Half-Life Asset Manager/bin` and add the following:
