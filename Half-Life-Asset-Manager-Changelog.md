@@ -1,3 +1,10 @@
+### Changes in V1.3.0 Beta 005
+
+### Project Changes
+
+* Added command line parameter "--log_to_file" to log to file [#201](https://github.com/Solokiller/HL_Tools/issues/201)
+* Reverted removal of offscreen OpenGL context (required after all) [#189](https://github.com/Solokiller/HL_Tools/issues/189)
+
 ### Changes in V1.3.0 Beta 004
 
 #### Bug Fixes
