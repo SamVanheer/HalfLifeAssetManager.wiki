@@ -44,3 +44,7 @@ Asset manager is based on model viewer and as such has the same functionality. H
 ## Changelog
 
 See [[Changelog|Half-Life-Asset-Manager-Changelog]]
+
+## Debug log output
+
+See [[Configuring Log File Output|Half-Life-Asset-Manager-Configuring-Log-File-Output]]
