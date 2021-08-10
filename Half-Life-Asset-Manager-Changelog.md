@@ -4,6 +4,7 @@
 
 * Added command line parameter "--log_to_file" to log to file [#201](https://github.com/Solokiller/HL_Tools/issues/201)
 * Reverted removal of offscreen OpenGL context (required after all) [#189](https://github.com/Solokiller/HL_Tools/issues/189)
+* Lowered minimum required OpenGL version to 2.1 [#189](https://github.com/Solokiller/HL_Tools/issues/189)
 
 ### Changes in V1.3.0 Beta 004
 
