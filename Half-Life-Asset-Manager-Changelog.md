@@ -1,3 +1,9 @@
+### Changes in V1.3.0 Beta 006
+
+### Installer Changes
+
+* Added libEGL.dll, libGLESv2.dll, d3dcompiler_47.dll (for ANGLE-based [D3D to OpenGL] OpenGL rendering) and opengl32sw.dll (OpenGL Software renderer)
+
 ### Changes in V1.3.0 Beta 005
 
 ### Project Changes
