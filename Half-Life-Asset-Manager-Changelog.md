@@ -3,6 +3,7 @@
 #### Bug Fixes
 
 * Fixed sequence playback pausing when changing sequences [#204](https://github.com/Solokiller/HL_Tools/issues/204)
+* Switch back to Scene widget when the Textures tab is no longer current when Textures panel sync is enabled [#168](https://github.com/Solokiller/HL_Tools/issues/168)
 
 ### Changes in V1.3.0 Beta 007
 
