@@ -1,3 +1,9 @@
+### Changes in V1.3.0 Beta 008
+
+#### Bug Fixes
+
+* Fixed sequence playback pausing when changing sequences [#204](https://github.com/Solokiller/HL_Tools/issues/204)
+
 ### Changes in V1.3.0 Beta 007
 
 #### Bug Fixes
