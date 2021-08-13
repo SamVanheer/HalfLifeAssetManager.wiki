@@ -1,12 +1,26 @@
+### Changes in V1.3.0 Beta 007
+
+#### Bug Fixes
+
+* Fixed drag'n-drop no longer working when an asset is open [#202](https://github.com/Solokiller/HL_Tools/issues/202)
+
+#### Project Changes
+
+* Force desktop OpenGL to be used at all times to prevent Qt from trying to use ANGLE (which fails to create OpenGL contexts) [#189](https://github.com/Solokiller/HL_Tools/issues/189)
+
+#### Installer Changes
+
+* Removed libEGL.dll, libGLESv2.dll, d3dcompiler_47.dll (for ANGLE-based [D3D to OpenGL] OpenGL rendering) and opengl32sw.dll (OpenGL Software renderer) due to not supporting required OpenGL features
+
 ### Changes in V1.3.0 Beta 006
 
-### Installer Changes
+#### Installer Changes
 
 * Added libEGL.dll, libGLESv2.dll, d3dcompiler_47.dll (for ANGLE-based [D3D to OpenGL] OpenGL rendering) and opengl32sw.dll (OpenGL Software renderer)
 
 ### Changes in V1.3.0 Beta 005
 
-### Project Changes
+#### Project Changes
 
 * Added command line parameter "--log_to_file" to log to file [#201](https://github.com/Solokiller/HL_Tools/issues/201)
 * Reverted removal of offscreen OpenGL context (required after all) [#189](https://github.com/Solokiller/HL_Tools/issues/189)
