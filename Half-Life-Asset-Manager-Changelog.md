@@ -4,6 +4,16 @@
 
 * Fixed sequence playback pausing when changing sequences [#204](https://github.com/Solokiller/HL_Tools/issues/204)
 * Switch back to Scene widget when the Textures tab is no longer current when Textures panel sync is enabled [#168](https://github.com/Solokiller/HL_Tools/issues/168)
+* Fixed a memory leak that caused the studiomodel entity to not be freed when the asset is closed
+
+#### Project Changes
+
+* Reworked uses of byte type to use either std::byte or std::uint8_t [#212](https://github.com/Solokiller/HL_Tools/issues/212)
+* Made the list of entities use dynamic allocation (this reduced memory usage by several dozen kilobytes) [#210](https://github.com/Solokiller/HL_Tools/issues/210)
+*  Improved entity creation & destruction logic [#211](https://github.com/Solokiller/HL_Tools/issues/211)
+*  Reworked logging to use Qt's logging system. Sound system, sprite and studio model renderer log output is now sent to the log file [#209](https://github.com/Solokiller/HL_Tools/issues/209)
+* Removed obsolete code
+* Cleaned up source code directory structure a bit
 
 ### Changes in V1.3.0 Beta 007
 
