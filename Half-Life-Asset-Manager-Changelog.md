@@ -12,6 +12,7 @@
 * Made the list of entities use dynamic allocation (this reduced memory usage by several dozen kilobytes) [#210](https://github.com/Solokiller/HL_Tools/issues/210)
 *  Improved entity creation & destruction logic [#211](https://github.com/Solokiller/HL_Tools/issues/211)
 *  Reworked logging to use Qt's logging system. Sound system, sprite and studio model renderer log output is now sent to the log file [#209](https://github.com/Solokiller/HL_Tools/issues/209)
+* Added more log output to help diagnose crashes during/after asset load [#208](https://github.com/Solokiller/HL_Tools/issues/208)
 * Removed obsolete code
 * Cleaned up source code directory structure a bit
 
