@@ -1,3 +1,7 @@
+### Changes in V1.3.0 Beta 009
+
+* Made unanimated mesh selectable through radio buttons instead of sequences [#175](https://github.com/Solokiller/HL_Tools/issues/175)
+
 ### Changes in V1.3.0 Beta 008
 
 #### Bug Fixes
