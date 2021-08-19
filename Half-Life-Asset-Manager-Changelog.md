@@ -3,6 +3,7 @@
 #### Bug Fixes
 
 * Fixed refreshing models leaking GPU memory [#206](https://github.com/Solokiller/HL_Tools/issues/206)
+* Fixed rotate transform not working properly when bone rotation is not zero (rotating models with multiple root bones still produces invalid positions) [#185](https://github.com/Solokiller/HL_Tools/issues/185)
 
 #### UI Changes
 
