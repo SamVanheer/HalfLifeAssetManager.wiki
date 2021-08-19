@@ -1,3 +1,5 @@
+[[< Back to Half-Life Asset Manager|Half-Life-Asset-Manager]]
+
 ### Changes in V1.3.0 Beta 009
 
 #### Bug Fixes
