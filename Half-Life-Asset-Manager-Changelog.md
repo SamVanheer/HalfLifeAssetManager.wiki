@@ -7,7 +7,7 @@
 
 #### UI Changes
 
-* Made unanimated mesh selectable through radio buttons instead of sequences [#175](https://github.com/Solokiller/HL_Tools/issues/175)
+* Made unanimated mesh selectable through a combo box on the main view bar instead of as a sequence [#175](https://github.com/Solokiller/HL_Tools/issues/175)
 
 #### Project Changes
 
