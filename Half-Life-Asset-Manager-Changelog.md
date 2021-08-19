@@ -12,6 +12,7 @@
 #### Project Changes
 
 * Improved application cleanup
+* Removed redundant exception types
 
 ### Changes in V1.3.0 Beta 008
 
