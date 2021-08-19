@@ -4,6 +4,7 @@
 
 * Fixed refreshing models leaking GPU memory [#206](https://github.com/Solokiller/HL_Tools/issues/206)
 * Fixed rotate transform not working properly when bone rotation is not zero (rotating models with multiple root bones still produces invalid positions) [#185](https://github.com/Solokiller/HL_Tools/issues/185)
+* Forced dock widgets to resize to their smallest size after docking them to prevent large gaps from forming [#168](https://github.com/Solokiller/HL_Tools/issues/168)
 
 #### UI Changes
 
