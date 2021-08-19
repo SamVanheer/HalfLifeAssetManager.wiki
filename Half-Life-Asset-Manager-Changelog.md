@@ -1,5 +1,11 @@
 [[< Back to Half-Life Asset Manager|Half-Life-Asset-Manager]]
 
+### Changes in V1.3.0 Beta 010
+
+#### Bug Fixes
+
+* Fixed body parts panel not disabling controller section if there are no controllers [#213](https://github.com/Solokiller/HL_Tools/issues/213)
+
 ### Changes in V1.3.0 Beta 009
 
 #### Bug Fixes
