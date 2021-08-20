@@ -12,6 +12,7 @@
 * Added build configuration info to About dialog [#217](https://github.com/Solokiller/HL_Tools/issues/217)
 * Use QMessageBox::about to show About dialog [#218](https://github.com/Solokiller/HL_Tools/issues/218)
 * Added About Qt action to the Help menu [#219](https://github.com/Solokiller/HL_Tools/issues/219)
+* Changed `log_to_file` command line option name to `log-to-file` [#201](https://github.com/Solokiller/HL_Tools/issues/201), [#208](https://github.com/Solokiller/HL_Tools/issues/208)
 
 ### Changes in V1.3.0 Beta 009
 
