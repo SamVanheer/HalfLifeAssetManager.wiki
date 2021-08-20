@@ -7,7 +7,7 @@ The change in executable name also has the advantage that associations with `HLM
 ## Minimum requirements
 
 * Operating system: Windows 7 or newer
-* OpenGL version: 3 or newer
+* OpenGL version: 2.1 or newer
 
 ## Download
 
