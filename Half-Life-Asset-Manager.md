@@ -37,6 +37,10 @@ Asset manager provides a number of options that allow for customization and enab
 
 Game configurations allow asset manager to access game content located in both the main game directory, as well as SteamPipe directories. It also supports mod directories. See [[Game configurations|Game-configurations]] for more information.
 
+### Portable Mode
+
+Launching Half-Life Asset Manager with the command line parameter `--portable` launches it in portable mode. In this mode the program configuration file is stored next to the executable, which makes it easier to run the program from a removable storage device or with multiple user accounts.
+
 ## Differences between Model Viewer and Asset Manager
 
 Asset manager is based on model viewer and as such has the same functionality. However asset manager has a completely rebuilt user interface designed using Qt instead of wxWidgets, and incorporates many improvements and new features.
