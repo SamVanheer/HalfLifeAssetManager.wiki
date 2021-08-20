@@ -1,154 +1,67 @@
 [[< Back to Half-Life Asset Manager|Half-Life-Asset-Manager]]
 
-### Changes in V1.3.0 Beta 010
+### Changes in V1.3.0
 
 #### Bug Fixes
 
-* Fixed body parts panel not disabling controller section if there are no controllers [#213](https://github.com/Solokiller/HL_Tools/issues/213)
-* Fixed nothing being rendered if there are no body parts in the model [#220](https://github.com/Solokiller/HL_Tools/issues/220)
-
-#### Project Changes
-
-* Added build configuration info to About dialog [#217](https://github.com/Solokiller/HL_Tools/issues/217)
-* Use QMessageBox::about to show About dialog [#218](https://github.com/Solokiller/HL_Tools/issues/218)
-* Added About Qt action to the Help menu [#219](https://github.com/Solokiller/HL_Tools/issues/219)
-* Changed `log_to_file` command line option name to `log-to-file` [#201](https://github.com/Solokiller/HL_Tools/issues/201), [#208](https://github.com/Solokiller/HL_Tools/issues/208)
-
-### Changes in V1.3.0 Beta 009
-
-#### Bug Fixes
-
-* Fixed refreshing models leaking GPU memory [#206](https://github.com/Solokiller/HL_Tools/issues/206)
-* Fixed rotate transform not working properly when bone rotation is not zero (rotating models with multiple root bones still produces invalid positions) [#185](https://github.com/Solokiller/HL_Tools/issues/185)
-* Forced dock widgets to resize to their smallest size after docking them to prevent large gaps from forming [#168](https://github.com/Solokiller/HL_Tools/issues/168)
-
-#### UI Changes
-
-* Made unanimated mesh selectable through a combo box on the main view bar instead of as a sequence [#175](https://github.com/Solokiller/HL_Tools/issues/175)
-
-#### Project Changes
-
-* Improved application cleanup
-* Removed redundant exception types
-
-### Changes in V1.3.0 Beta 008
-
-#### Bug Fixes
-
-* Fixed sequence playback pausing when changing sequences [#204](https://github.com/Solokiller/HL_Tools/issues/204)
-* Switch back to Scene widget when the Textures tab is no longer current when Textures panel sync is enabled [#168](https://github.com/Solokiller/HL_Tools/issues/168)
-* Fixed a memory leak that caused the studiomodel entity to not be freed when the asset is closed
-
-#### Project Changes
-
-* Reworked uses of byte type to use either std::byte or std::uint8_t [#212](https://github.com/Solokiller/HL_Tools/issues/212)
-* Made the list of entities use dynamic allocation (this reduced memory usage by several dozen kilobytes) [#210](https://github.com/Solokiller/HL_Tools/issues/210)
-*  Improved entity creation & destruction logic [#211](https://github.com/Solokiller/HL_Tools/issues/211)
-*  Reworked logging to use Qt's logging system. Sound system, sprite and studio model renderer log output is now sent to the log file [#209](https://github.com/Solokiller/HL_Tools/issues/209)
-* Added more log output to help diagnose crashes during/after asset load [#208](https://github.com/Solokiller/HL_Tools/issues/208)
-* Removed obsolete code
-* Cleaned up source code directory structure a bit
-
-### Changes in V1.3.0 Beta 007
-
-#### Bug Fixes
-
-* Fixed drag'n-drop no longer working when an asset is open [#202](https://github.com/Solokiller/HL_Tools/issues/202)
-
-#### Project Changes
-
-* Force desktop OpenGL to be used at all times to prevent Qt from trying to use ANGLE (which fails to create OpenGL contexts) [#189](https://github.com/Solokiller/HL_Tools/issues/189)
-
-#### Installer Changes
-
-* Removed libEGL.dll, libGLESv2.dll, d3dcompiler_47.dll (for ANGLE-based [D3D to OpenGL] OpenGL rendering) and opengl32sw.dll (OpenGL Software renderer) due to not supporting required OpenGL features
-
-### Changes in V1.3.0 Beta 006
-
-#### Installer Changes
-
-* Added libEGL.dll, libGLESv2.dll, d3dcompiler_47.dll (for ANGLE-based [D3D to OpenGL] OpenGL rendering) and opengl32sw.dll (OpenGL Software renderer)
-
-### Changes in V1.3.0 Beta 005
-
-#### Project Changes
-
-* Added command line parameter "--log_to_file" to log to file [#201](https://github.com/Solokiller/HL_Tools/issues/201)
-* Reverted removal of offscreen OpenGL context (required after all) [#189](https://github.com/Solokiller/HL_Tools/issues/189)
-* Lowered minimum required OpenGL version to 2.1 [#189](https://github.com/Solokiller/HL_Tools/issues/189)
-
-### Changes in V1.3.0 Beta 004
-
-#### Bug Fixes
-
-* Removed unnecessary OpenGL context used for offscreen operations (global share context will do fine) [#189](https://github.com/Solokiller/HL_Tools/issues/189)
-
-### Changes in V1.3.0 Beta 003
-
-#### Bug Fixes
-
-* Fixed Body Parts panel not showing body, submodel, skin if there are no controllers in model [#197](https://github.com/Solokiller/HL_Tools/issues/197)
-* Fixed mirror on axis not always mirroring on the correct axis [#199](https://github.com/Solokiller/HL_Tools/issues/199)
-* Fixed cancelling program close with unsaved asset causing crash [#198](https://github.com/Solokiller/HL_Tools/issues/198)
-
-#### UI Changes
-
-* Changed OpenGL version to 1.0 [#189](https://github.com/Solokiller/HL_Tools/issues/189)
-
-#### Project Changes
-
-* * Reworked matrix calculations to be consistent [#194](https://github.com/Solokiller/HL_Tools/issues/194)
-
-### Changes in V1.3.0 Beta 002
-
-#### UI Changes
-
-* Made OpenGL version check non-fatal, made it into a one off warning instead [#189](https://github.com/Solokiller/HL_Tools/issues/189)
-    * It may be possible to run HLAM 1.x with OpenGL 1 only, but this requires testing
-* Added actions to place camera on positive or negative X/Y/Z axis [#191](https://github.com/Solokiller/HL_Tools/issues/191)
-* Added more checkboxes to Scale mode [#186](https://github.com/Solokiller/HL_Tools/issues/186)
-    * Separated Scale Meshes into Scale Meshes, Scale Hitboxes and Scale Sequence BBoxes
-    * Added Scale Eye Position and Scale Attachments
-
-### Changes in V1.3.0 Beta 001
-
-#### Bug Fixes
-
-* Fixed Show Normals drawing normals behind the model if certain other Show checkboxes are enabled [#173](https://github.com/Solokiller/HL_Tools/issues/173)
 * Fixed FPS counter not updating when Scene view is inactive [#174](https://github.com/Solokiller/HL_Tools/issues/174)
+* Fixed nothing being rendered if there are no body parts in the model [#220](https://github.com/Solokiller/HL_Tools/issues/220)
+* Fixed refreshing models leaking GPU memory [#206](https://github.com/Solokiller/HL_Tools/issues/206)
+* Fixed a memory leak that caused the studiomodel entity to not be freed when the asset is closed
+* Fixed drag'n-drop no longer working when an asset is open [#202](https://github.com/Solokiller/HL_Tools/issues/202)
+* Fixed mirror on axis not always mirroring on the correct axis [#199](https://github.com/Solokiller/HL_Tools/issues/199)
+* Fixed Show Normals drawing normals behind the model if certain other Show checkboxes are enabled [#173](https://github.com/Solokiller/HL_Tools/issues/173)
 
 #### UI Changes
 
 * Used consistent label format (removal of colons) in UI [#166](https://github.com/Solokiller/HL_Tools/issues/166)
 * Used consistent spacing in UI [#167](https://github.com/Solokiller/HL_Tools/issues/167)
 * Redesigned studio model UI to use dock widgets [#168](https://github.com/Solokiller/HL_Tools/issues/168)
-    * It is possible that some dock panel layout combinations can lead to incorrect window and dock area sizes, this is due to the size of the panels. To fix this resize the window (minimizing and maximizing) or move the panels.
-    * The Textures panel now draws textures on a separate Texture view that can be toggled using a separate tab bar next to the FPS and drawn polygons counters. By default opening the Textures panel while it is in tabbed dock mode will also switch to the Texture view, but this can be disabled in the Options dialog
+    * The Textures panel now draws textures on a separate Texture view that can be toggled using a separate tab bar next to the FPS and drawn polygons counters. By default opening the Textures panel while it is in tabbed dock mode will also switch to the Texture view (and closing the panel will switch back to the Scene view), but this can be disabled in the Options dialog
 * Added 4 pixels of margin on the left and right of dock panels to improve readability of text on the edges of panels
 * Streamlined UI widgets using SetFixedSize constraint (this reduces widget size when used as dock panels) [#165](https://github.com/Solokiller/HL_Tools/issues/165)
 * Moved Model Flags back to its own panel and made it hidden by default since it's rarely used [#170](https://github.com/Solokiller/HL_Tools/issues/170)
+* Added Skeleton pose (the skeleton as defined in a modeling program) as a viewable pose through a combo box on the main view bar. This disables the Sequences panel because sequence settings do not affect the model in this pose [#175](https://github.com/Solokiller/HL_Tools/issues/175)
 * Model Data panel changes: [#169](https://github.com/Solokiller/HL_Tools/issues/169)
     * Flip Normals is now an `Asset` menu action.
-    * The Origin and Scale edit widgets are now part of a new panel called `Transformation`. Hidden by default, can be opened either through the `Asset->Panels` menu, by right clicking in a dock area or by using the keyboard shortcut `CTRL+M`. This panel lets you move the model's contents and scale the meshes or the bones, or both at once. The behavior of this panel differs a bit from the Model Data version in that it doesn't try to retain information about previous transformation operations. The `Move` mode always treats the input as the amount to move the model, rather than the absolute offset to move the model to. A checkbox has been added that auto-resets the values entered on application, and the values are also reset when the panel is closed.
+    * The Origin and Scale edit widgets are now part of a new panel called `Transformation`. Hidden by default, can be opened either through the `Asset->Panels` menu, by right clicking in a dock area or by using the keyboard shortcut `CTRL+M`. This panel lets you move the model's contents and scale parts of the model. The behavior of this panel differs a bit from the Model Data version in that it doesn't try to retain information about previous transformation operations. The `Move` mode always treats the input as the amount to move the model, rather than the absolute offset to move the model to. A checkbox has been added that auto-resets the values entered on application, and the values are also reset when the panel is closed.
     * The remaining Model Data edit widgets have been placed side by side for easier use. When docked in the left or right dock areas, or floated, the panel will lay itself out vertically to minimize its width.
-* Added unanimated pose (the skeleton as defined in a modeling program) as `reference_mesh` sequence [#175](https://github.com/Solokiller/HL_Tools/issues/175)
-* Added a label to show the number of root bones in the model to the Sequences panel [#177](https://github.com/Solokiller/HL_Tools/issues/177)
+* Added more checkboxes to Scale mode [#186](https://github.com/Solokiller/HL_Tools/issues/186)
+    * Separated Scale Meshes into Scale Meshes, Scale Hitboxes and Scale Sequence BBoxes
+    * Added Scale Eye Position and Scale Attachments
 * Added the option to rotate the entire model [#155](https://github.com/Solokiller/HL_Tools/issues/155)
-    * This is part of the new `Transformation` panel. It will rotate root bones and change their rotation values. This may not work perfectly depending on the model, if you encounter problems it's best to modify the model in a modeling program instead.
+    * This is part of the new `Transformation` panel. It will rotate root bones and change their rotation values. This may not work perfectly depending on the model (models with multiple root bones tend to have problems rotating), if you encounter problems it's best to modify the model in a modeling program instead.
+    * Note that this rotates the skeleton which is often posed differently than the actual animations, so use the new Skeleton pose feature to better preview changes.
+* Added a label to show the number of root bones in the model to the Sequences panel [#177](https://github.com/Solokiller/HL_Tools/issues/177)
 * The program will now remember which screen it was last opened on and will open on that screen [#125](https://github.com/Solokiller/HL_Tools/issues/125)
-* Added the option to pause sequence playback when clicking on timeline [#124](https://github.com/Solokiller/HL_Tools/issues/124)
-* Moved existing model object position manipulation widgets to the new Scene panel [#179](https://github.com/Solokiller/HL_Tools/issues/179)
+* Added the option to pause sequence playback when clicking on the timeline [#124](https://github.com/Solokiller/HL_Tools/issues/124)
+* Moved existing model object position manipulation widgets (Center On World Origin, Align On Ground) to the new Scene panel [#179](https://github.com/Solokiller/HL_Tools/issues/179)
 * Moved existing ground & background widgets (Show, Load/Unload, etc) to the Scene panel [#180](https://github.com/Solokiller/HL_Tools/issues/180)
 * The ground and background are now automatically shown when selecting a texture [#181](https://github.com/Solokiller/HL_Tools/issues/181)
 * Added ground origin edit widget to allow changing the ground position in the world [#108](https://github.com/Solokiller/HL_Tools/issues/108)
     * Note: mirror on ground does not work properly if the ground has been moved up or down. This is slated for a fix in HLAM 2.0.0, see [#182](https://github.com/Solokiller/HL_Tools/issues/182)
 * The object that the model is attached to can now be moved around in the 3D scene (this does not change model data) [#184](https://github.com/Solokiller/HL_Tools/issues/184)
 * PS2 `.dol` Studiomodel files are now loaded using a separate extension in the file extension list, and are now renamed on load to `.mdl`. The UI no longer incorrectly claims to be able to save models as `.dol`. Using `CTRL+S` to save will no longer overwrite the `.dol` file with a regular `.mdl` file as a result [#183](https://github.com/Solokiller/HL_Tools/issues/183)
+* Made OpenGL version check non-fatal, made it into a one off warning instead [#189](https://github.com/Solokiller/HL_Tools/issues/189)
+* Added actions to place camera on positive or negative X/Y/Z axis [#191](https://github.com/Solokiller/HL_Tools/issues/191)
 
 #### Project Changes
 
-* Made InfoBar and Timeline default constructible [#171](https://github.com/Solokiller/HL_Tools/issues/171)
-* Defined StudioModel edit widget in UI files & separate central widget code [#172](https://github.com/Solokiller/HL_Tools/issues/172)
+* Added build configuration info to About dialog [#217](https://github.com/Solokiller/HL_Tools/issues/217)
+* Use QMessageBox::about to show About dialog [#218](https://github.com/Solokiller/HL_Tools/issues/218)
+* Added About Qt action to the Help menu [#219](https://github.com/Solokiller/HL_Tools/issues/219)
+* Reworked uses of `byte` type to use either `std::byte` or `std::uint8_t` [#212](https://github.com/Solokiller/HL_Tools/issues/212)
+* Made the list of entities use dynamic allocation (this reduced memory usage by several dozen kilobytes) [#210](https://github.com/Solokiller/HL_Tools/issues/210)
+*  Improved entity creation & destruction logic [#211](https://github.com/Solokiller/HL_Tools/issues/211)
+* Force desktop OpenGL to be used at all times to prevent Qt from trying to use ANGLE (which fails to create OpenGL contexts) [#189](https://github.com/Solokiller/HL_Tools/issues/189)
+* Lowered minimum required OpenGL version to 2.1 [#189](https://github.com/Solokiller/HL_Tools/issues/189)
+* Added command line parameter `--log-to-file` to log to a file along with log output to help diagnose problems [#201](https://github.com/Solokiller/HL_Tools/issues/201), [#208](https://github.com/Solokiller/HL_Tools/issues/208)
+    * Reworked existing logging code to use Qt's logging system. Sound system, sprite and studio model renderer log output is now sent to the log file [#209](https://github.com/Solokiller/HL_Tools/issues/209)
+* Reworked matrix calculations to be consistent [#194](https://github.com/Solokiller/HL_Tools/issues/194)
+* Improved application cleanup on shutdown
+* Removed redundant exception types
+* Removed obsolete code
+* Cleaned up source code directory structure a bit
 * Miscellaneous refactoring and cleanup
 
 ### Changes in V1.2.0
