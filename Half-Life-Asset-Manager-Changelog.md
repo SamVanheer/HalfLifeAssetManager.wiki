@@ -6,6 +6,10 @@
 
 * Fixed body parts panel not disabling controller section if there are no controllers [#213](https://github.com/Solokiller/HL_Tools/issues/213)
 
+#### Project Changes
+
+*  Added build configuration info to About dialog [#217](https://github.com/Solokiller/HL_Tools/issues/217)
+
 ### Changes in V1.3.0 Beta 009
 
 #### Bug Fixes
