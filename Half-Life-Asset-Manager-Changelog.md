@@ -5,6 +5,7 @@
 #### Bug Fixes
 
 * Fixed body parts panel not disabling controller section if there are no controllers [#213](https://github.com/Solokiller/HL_Tools/issues/213)
+* Fixed nothing being rendered if there are no body parts in the model [#220](https://github.com/Solokiller/HL_Tools/issues/220)
 
 #### Project Changes
 
