@@ -18,6 +18,14 @@ Game configurations allow model viewer to access game content located in both th
 
 ## Changelog
 
+### V2.11
+
+* Removed unnecessary filesystem path canonicalization (broken on Windows XP)
+* Disabled "correct sequence group filenames" feature on Windows XP (does not work due to non-functional filesystem support)
+* Recompiled HLMV using Visual Studio 2017 to ensure the program works on Windows XP
+* Bundled the latest Visual C++ redistributable (16.7) that works properly on Windows XP so users can run the program properly
+* Note for Windows XP users: do not install Visual C++ redistributables newer than version 16.7 (file version 14.27.29114.0). Newer redistributables will install a runtime that does not work on Windows XP and will break programs that rely on it
+
 ### V2.10
 
 * Fix bodyparts submodel defaulting to first submodel when changing selected body part instead of using the current submodel for that part
