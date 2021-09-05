@@ -25,7 +25,8 @@ Game configurations allow model viewer to access game content located in both th
 * Disabled depth writing instead of clearing depth buffer bit so the OpenGL window isn't black in Textures mode [#223](https://github.com/SamVanheer/HL_Tools/issues/223)
 * Recompiled HLMV using Visual Studio 2017 to ensure the program works on Windows XP
 * Bundled the latest Visual C++ redistributable (16.7) that works properly on Windows XP so users can run the program properly
-* Note for Windows XP users: do not install Visual C++ redistributables newer than version 16.7 (file version 14.27.29114.0). Newer redistributables will install a runtime that does not work on Windows XP and will break programs that rely on it
+
+Note for Windows XP users: do not install Visual C++ redistributables newer than version 16.7 (file version 14.27.29114.0). Newer redistributables will install a runtime that does not work on Windows XP and will break programs that rely on it. If you have one installed it is recommended to uninstall it.
 
 ### V2.10
 
