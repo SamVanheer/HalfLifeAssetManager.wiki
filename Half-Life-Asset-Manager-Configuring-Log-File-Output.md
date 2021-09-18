@@ -1,4 +1,4 @@
-Half-Life Asset Manager can output log information to a file. To enable this, add the command line parameter `--log_to_file` to the command line.
+Half-Life Asset Manager can output log information to a file. To enable this, add the command line parameter `--log-to-file` to the command line.
 
 Create a desktop shortcut to add this when launching the program directly.
 
