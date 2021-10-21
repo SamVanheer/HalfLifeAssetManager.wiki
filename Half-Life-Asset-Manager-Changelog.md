@@ -5,6 +5,7 @@
 #### Installer changes
 
 * Check if operating system is supported in installer [#227](https://github.com/SamVanheer/HL_Tools/issues/227)
+* Added option to allow closing tabs using middle mouse button [#215](https://github.com/SamVanheer/HL_Tools/issues/215)
 
 ### Changes in V1.3.0
 
