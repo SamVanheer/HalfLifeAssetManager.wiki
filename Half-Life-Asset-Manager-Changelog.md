@@ -1,5 +1,11 @@
 [[< Back to Half-Life Asset Manager|Half-Life-Asset-Manager]]
 
+### Changes in V2.0.0
+
+#### Installer changes
+
+* Check if operating system is supported in installer [#227](https://github.com/SamVanheer/HL_Tools/issues/227)
+
 ### Changes in V1.3.0
 
 #### Bug Fixes
