@@ -7,6 +7,7 @@
 * Check if operating system is supported in installer [#227](https://github.com/SamVanheer/HL_Tools/issues/227)
 * Added option to allow closing tabs using middle mouse button [#215](https://github.com/SamVanheer/HL_Tools/issues/215)
 * Key input is now forwarded from the scene widget to the last object to have focus [#228](https://github.com/SamVanheer/HL_Tools/issues/228)
+* Removed minimum width settings from timeline sliders [#235](https://github.com/SamVanheer/HL_Tools/issues/235)
 
 ### Changes in V1.3.0
 
