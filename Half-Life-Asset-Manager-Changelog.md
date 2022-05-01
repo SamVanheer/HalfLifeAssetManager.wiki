@@ -19,6 +19,7 @@
 
 * Now compiled with Visual Studio 2022
 * Third party dependencies are now included using Git submodules instead of including the files in the repository itself or requiring developers to set up the dependencies manually. Dependencies are part of the generated build system and will be built as needed
+* Development builds are automatically built by Github continuous integration and are available for 90 days as a downloadable artifact. See the [Actions](https://github.com/SamVanheer/HL_Tools/actions) tab for automatic builds
 
 ### Changes in V1.3.0
 
