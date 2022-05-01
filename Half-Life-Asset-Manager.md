@@ -11,7 +11,7 @@ The change in executable name also has the advantage that associations with `HLM
 
 ## Download
 
-See the releases for a download link: https://github.com/Solokiller/HL_Tools/releases
+See the releases for a download link: https://github.com/SamVanheer/HL_Tools/releases
 
 ## Installation
 
