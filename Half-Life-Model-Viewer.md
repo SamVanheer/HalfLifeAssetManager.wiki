@@ -6,7 +6,7 @@ Half-Life Model Viewer is a tool based on HLMV 1.25 and Jed's Model Viewer 1.36 
 
 ## Download
 
-See the releases for a download link: https://github.com/Solokiller/HL_Tools/releases
+See the releases for a download link: https://github.com/SamVanheer/HL_Tools/releases
 
 ## Options
 
@@ -172,7 +172,7 @@ Note for Windows XP users: do not install Visual C++ redistributables newer than
 
 * Upgraded wxWidgets to 3.1.2
 * (For developers only) Reworked wxWidgets library dependency lookup to find the installation automatically. This makes potential cross platform development easier
-* Fixed a bug that made it impossible to change skin families if the model has an external textures file (*T.mdl) (Thanks Marphy Black). See https://github.com/Solokiller/HL_Tools/issues/57
+* Fixed a bug that made it impossible to change skin families if the model has an external textures file (*T.mdl) (Thanks Marphy Black). See https://github.com/SamVanheer/HL_Tools/issues/57
 * Compiled with Visual Studio 2017 targeting Windows XP with the v141_xp toolset
 
 ### V2.1 Beta
