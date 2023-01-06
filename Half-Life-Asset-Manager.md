@@ -13,6 +13,16 @@ The change in executable name also has the advantage that associations with `HLM
 
 See the releases for a download link: https://github.com/SamVanheer/HL_Tools/releases
 
+## Development builds
+
+Development builds can be downloaded from the Github Actions runs: https://github.com/SamVanheer/HL_Tools/actions
+
+These are work-in-progress builds with known issues. Refrain from using these for anything other than testing individual features and bug fixes.
+
+It is recommended to use portable mode (see below) to avoid corrupting the configuration file.
+
+You will need to install the latest Visual C++ x86 redistributable yourself to run these builds: https://aka.ms/vs/17/release/vc_redist.x86.exe
+
 ## Installation
 
 The installer will take care of most of the installation process. Simply run the installer, change the install location if desired, choose which file extensions to associate the program with, and the installer will do the rest.
