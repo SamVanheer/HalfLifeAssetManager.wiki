@@ -62,3 +62,11 @@ See [[Changelog|Half-Life-Asset-Manager-Changelog]]
 ## Debug log output
 
 See [[Configuring Log File Output|Half-Life-Asset-Manager-Configuring-Log-File-Output]]
+
+## Third party libraries
+
+There are several third party libraries used by Half-Life Asset Manager.
+
+Most of these are acquired using [vcpkg](https://vcpkg.io). You can find a list of these dependencies here: https://github.com/SamVanheer/HL_Tools/blob/dev/vcpkg.json
+
+Additionally Qt 5.15.2 (cross platform GUI framework) is also used and has to be installed using Qt's maintenance tool. The maintenance tool is part of the Qt open source release, which you can download here: https://www.qt.io/download
